@@ -1,6 +1,56 @@
 {
  "entries": [
   {
+   "date": "2026-11-28",
+   "changes": [
+    "<span class=\"cl-new\">New</span> 1 listing: 315 164th Ave NE ($950,000).",
+    "A Bellevue 98008 sweep home, 4 beds / 2 baths, 1,660 sqft, listed Nov 25 and at 3 cumulative days. The BSD boundary file places it in the Phantom Lake attendance area, not a target catchment. Redfin&rsquo;s history shows a public-records sale in Aug 2026 for $517,000, so it is back on the market about four months after a recorded sale. It ties 16042 SE 10th St and 8109 Avondale Way NE as the lowest asking price the tracker carries.",
+    "No price changes since last refresh.",
+    "<span class=\"cl-off\">Pending</span> 3 went under contract: 5802 111th Ave SE ($1,690,000), 11758 168th Pl NE ($1,730,000), 16719 SE 4th Pl ($1,549,950).",
+    "5802 111th Ave SE is a Newport Heights target home, under contract at 42 cumulative days with no cut. The other two are sweep homes that had sat and been cut: 11758 168th Pl NE (Redmond 98052) at 95 days after a $135,000 cut, and 16719 SE 4th Pl (Bellevue 98008) at 114 days after a $50,000 cut. All three cumulative-day counts are frozen in cdom.json.",
+    "<span class=\"cl-off\">Delisted</span> 2 left the market: 10503 158th Ave NE ($1,625,000), 14330 172nd Ave NE ($1,995,000).",
+    "Neither is on a pending page and both Redfin pages have lost their MLS number. The last recorded sales on those pages are from 1990 and 2009, so these read as withdrawals rather than closings. Both are Redmond 98052 sweep homes; they had last read 47 and 131 cumulative days (Nov 4 readings). The realtor.com cross-check could not run this time, so these have not been second-checked.",
+    "Listing details: Redfin now spells 16717 SE 19th St as &ldquo;16717 19th St&rdquo;. It is the same Redfin property page and stays under its tracked address.",
+    "The 30-yr fixed eased to 7.21% from 7.28% (Freddie Mac PMMS, Nov 25, published a day early for Thanksgiving). ZIP typical values and the rent comp are unchanged; both are monthly series and carry forward between monthly refetches.",
+    "Data note: realtor.com could not be reached this time, so realtor ids and coordinates carry forward from the last refresh. The new listing uses Redfin&rsquo;s coordinates and has no realtor id or price-history badge yet.",
+    "This entry covers 4 days since the last refresh on 2026-11-24. Tracking 68 active listings across four school catchments + two ZIP sweeps."
+   ],
+   "read": {
+    "lean": "rent",
+    "headline": "A quiet four days: one new $950,000 listing against three contracts and two withdrawals leaves 68 homes, the 30-yr fixed eased to 7.21%, and the default rent lean holds at about $226K over seven years.",
+    "points": [
+     "<strong>Inventory slipped again.</strong> The tracker holds 68 active homes, down from 72 four days ago: 1 arrival against 5 departures (3 contracts and 2 withdrawals). Target catchments fell to 11 from 12 (Audubon 2, Somerset 3, Woodridge 2, Newport Heights 4), the loss in Newport Heights. 27 of 68 are under $1.5M, against 26 of 72 last time. The two ZIP sweeps hold the rest (Redmond 98052 37, Bellevue 98008 20).",
+     "<strong>Momentum was quiet.</strong> No asking price moved since the last refresh, against one cut last time. 40 of 68 actives carry a cut flag, against 43 of 72. Two of the three new contracts came on homes that had been cut and had sat past 90 days. The third, in Newport Heights, went at 42 days with no cut.",
+     "<strong>What pending actually says.</strong> Pending is a stock that drains on a 30&ndash;45 day escrow clock, not a weekly flow, so three contracts over four days says little either way. Across all 96 recorded pendings, the median home went under contract at 35 cumulative days (quartiles about 14/35/76), and 41 of 96 (43%) did so inside a month. That median is biased low, because homes still sitting have not yet added their larger numbers. 18 actives have passed 90 days, against 19 pendings that reached contract after 90. Closed homes also lose their count, so the true time to contract runs longer. 40 of the 96 pendings followed a logged cut, including 2 of the 3 new ones. Contracts logged Nov 18 through Nov 24 are 4&ndash;10 days into escrow, and even 14&ndash;27 days would be a normal closing timeline, not evidence of deals at risk.",
+     "<strong>Time on market.</strong> The median active listing reads 47 cumulative days at its last reading, 18 of 68 are past 90, and the longest-sitting is 7337 151st Ave NE at 252 days as of its Nov 18 reading.",
+     "<strong>Financing eased slightly.</strong> The 30-yr fixed is 7.21% (Freddie Mac PMMS, Nov 25), down 0.07 points. At $1.5M with 20% down that is about $8,154 a month in principal and interest, or $10,616 with tax and insurance. The average 4BD rent comp is $4,768 a month (as of 2026-11).",
+     "<strong>Entry price in a strong catchment.</strong> The cheapest target-catchment home is still 17921 NE 27th St (Audubon) at $1,348,500, 70 cumulative days in as of its Nov 4 reading. Next is 13233 SE 51st Pl (Somerset) at $1,425,000, 65 days in as of Nov 21. Those two remain the only target homes under $1.5M. Across the whole tracker the floor is $950,000, shared by three ZIP-sweep homes outside the target catchments: 16042 SE 10th St, 315 164th Ave NE and 8109 Avondale Way NE.",
+     "<strong>Implication.</strong> On the page&rsquo;s calculator at $1.5M, 20% down, 7.21% and 3%/yr appreciation, renting comes out about $225,609 cheaper over seven years, with breakeven around year 17. That breakeven is highly sensitive to the appreciation assumption: at 1%/yr it moves to about year 29, and at 0% renting stays cheaper for 30 years. Both ZIP typical values (Zillow ZHVI, through Sept 30) are negative year over year, Redmond 98052 &minus;4.3% and Bellevue 98008 &minus;5.3%, so the default 3% is an assumption, not an observation."
+    ]
+   },
+   "metrics": {
+    "active": 68,
+    "strong": 11,
+    "under15": 27,
+    "rate": 7.21,
+    "zhviRedmond": 1255271,
+    "zhviBellevue": 1291296,
+    "rent": 4768,
+    "cutsTotal": 40,
+    "new": 1,
+    "pending": 3,
+    "delisted": 2,
+    "cdomMedian": 47,
+    "cdomOver90": 18,
+    "cdomMax": 252,
+    "cdomAtContractMedian": 35,
+    "pendingStock": 96,
+    "reached90Active": 18,
+    "reached90Pending": 19,
+    "pendingCutFirst": 40
+   }
+  },
+  {
    "date": "2026-11-24",
    "changes": [
     "<span class=\"cl-new\">New</span> 1 listing returned: 8109 Avondale Way NE ($950,000).",

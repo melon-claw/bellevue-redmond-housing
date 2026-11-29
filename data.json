@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-28",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -19,11 +19,11 @@
   },
   {
    "lbl": "30-yr fixed rate",
-   "val": "7.28%",
-   "delta": "Freddie Mac Nov 19, 2026",
-   "dir": "up",
+   "val": "7.21%",
+   "delta": "Freddie Mac Nov 25, 2026",
+   "dir": "down",
    "src": "Freddie Mac PMMS",
-   "asof": "2026-11-19"
+   "asof": "2026-11-25"
   },
   {
    "lbl": "Avg 4BD rent",
@@ -336,26 +336,6 @@
    "elemSrc": "bsd-2024-25",
    "cut": 100000,
    "cutDate": "2026-11-21"
-  },
-  {
-   "addr": "5802 111th Ave SE",
-   "city": "Bellevue",
-   "zip": "98006",
-   "price": 1690000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 3760,
-   "sd": "BSD",
-   "school": "Newport Heights",
-   "redfin": "https://www.redfin.com/WA/Bellevue/5802-111th-Ave-SE-98006/home/415766",
-   "mpr": "2723838496",
-   "lat": 47.551206,
-   "lon": -122.191549,
-   "note": "New listing; Redfin First Look, 4BD/3BA, 3,760 sqft",
-   "cdom": 26,
-   "cdomDate": "2026-11-04",
-   "elem": "Newport Heights",
-   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "4935 116th Pl SE",
@@ -673,26 +653,6 @@
    "elemFlag": "district-mismatch"
   },
   {
-   "addr": "10503 158th Ave NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1625000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2630,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/10503-158th-Ave-NE-98052/home/324606",
-   "mpr": "1574642734",
-   "lat": 47.693439,
-   "lon": -122.128026,
-   "note": "",
-   "cdom": 47,
-   "cdomDate": "2026-11-04",
-   "cut": 75000,
-   "cutDate": "2026-10-04"
-  },
-  {
    "addr": "17626 NE 136th St",
    "city": "Redmond",
    "zip": "98052",
@@ -833,26 +793,6 @@
    "cutDate": "2026-11-18"
   },
   {
-   "addr": "11758 168th Pl NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1730000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 3040,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/11758-168th-Pl-NE-98052/home/18661300",
-   "mpr": "1200696394",
-   "lat": 47.705094,
-   "lon": -122.115308,
-   "note": "New listing; Education Hill area",
-   "cut": 135000,
-   "cutDate": "2026-11-08",
-   "cdom": 79,
-   "cdomDate": "2026-11-08"
-  },
-  {
    "addr": "18947 NE 68th St",
    "city": "Redmond",
    "zip": "98052",
@@ -969,6 +909,24 @@
    "mpr": "2175568285"
   },
   {
+   "addr": "17015 NE 112th Way",
+   "city": "Redmond",
+   "zip": "98052",
+   "price": 1850000,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 3394,
+   "sd": "LWSD",
+   "school": "Redmond 98052",
+   "note": "New to the tracker 2026-11-18; Redfin status First Look",
+   "redfin": "https://www.redfin.com/WA/Redmond/17015-NE-112th-Way-98052/home/322916",
+   "lat": 47.700605,
+   "lon": -122.111832,
+   "mpr": "1460759236",
+   "cdom": 1,
+   "cdomDate": "2026-11-18"
+  },
+  {
    "addr": "18115 NE 113th St",
    "city": "Redmond",
    "zip": "98052",
@@ -989,22 +947,24 @@
    "cutDate": "2026-10-11"
   },
   {
-   "addr": "17015 NE 112th Way",
+   "addr": "4924 162nd Ct NE",
    "city": "Redmond",
    "zip": "98052",
-   "price": 1850000,
+   "price": 1875000,
    "beds": 4,
    "baths": 2.5,
-   "sqft": 3394,
+   "sqft": 2900,
    "sd": "LWSD",
    "school": "Redmond 98052",
-   "note": "New to the tracker 2026-11-18; Redfin status First Look",
-   "redfin": "https://www.redfin.com/WA/Redmond/17015-NE-112th-Way-98052/home/322916",
-   "lat": 47.700605,
-   "lon": -122.111832,
-   "mpr": "1460759236",
-   "cdom": 1,
-   "cdomDate": "2026-11-18"
+   "redfin": "https://www.redfin.com/WA/Redmond/4924-162nd-Ct-NE-98052/home/505475",
+   "note": "New listing Nov 3",
+   "mpr": "1365425435",
+   "lat": 47.654596,
+   "lon": -122.124593,
+   "cdom": 21,
+   "cdomDate": "2026-11-24",
+   "cut": 75000,
+   "cutDate": "2026-11-24"
   },
   {
    "addr": "12019 178th Pl NE",
@@ -1025,26 +985,6 @@
    "cdomDate": "2026-11-04",
    "cut": 75000,
    "cutDate": "2026-10-25"
-  },
-  {
-   "addr": "4924 162nd Ct NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1875000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2900,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/4924-162nd-Ct-NE-98052/home/505475",
-   "note": "New listing Nov 3",
-   "mpr": "1365425435",
-   "lat": 47.654596,
-   "lon": -122.124593,
-   "cdom": 21,
-   "cdomDate": "2026-11-24",
-   "cut": 75000,
-   "cutDate": "2026-11-24"
   },
   {
    "addr": "11727 165th Pl NE",
@@ -1124,24 +1064,6 @@
    "mpr": "1670425133"
   },
   {
-   "addr": "14330 172nd Ave NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1995000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 3025,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/14330-172nd-Ave-NE-98052/home/451333",
-   "mpr": "1319549134",
-   "lat": 47.730447,
-   "lon": -122.10954,
-   "note": "New to the tracker; 3,025 sqft, on market 65 days by MLS count",
-   "cdom": 131,
-   "cdomDate": "2026-11-04"
-  },
-  {
    "addr": "12099 164th Ct NE",
    "city": "Redmond",
    "zip": "98052",
@@ -1200,6 +1122,25 @@
    "cutDate": "2026-09-26",
    "cdom": 54,
    "cdomDate": "2026-11-04"
+  },
+  {
+   "addr": "315 164th Ave NE",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 950000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1660,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "redfin": "https://www.redfin.com/WA/Bellevue/315-164th-Ave-NE-98008/home/501124",
+   "lat": 47.613127,
+   "lon": -122.12178,
+   "note": "New Nov 25; public records show a sale in Aug 2026 for $517,000",
+   "cdom": 3,
+   "cdomDate": "2026-11-28",
+   "elem": "Phantom Lake",
+   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "2647 168th Ave NE",
@@ -1433,28 +1374,6 @@
    "cutDate": "2026-11-21"
   },
   {
-   "addr": "16719 SE 4th Pl",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1549950,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2140,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/16719-SE-4th-Pl-98008/home/428231",
-   "mpr": "2597644826",
-   "lat": 47.606265,
-   "lon": -122.118374,
-   "elem": "Phantom Lake",
-   "elemSrc": "bsd-2024-25",
-   "note": "Back on the market after a pending-inspection that did not close (went pending Aug 23); Lake Hills, 4/3, 2,140 sqft",
-   "cut": 50000,
-   "cutDate": "2026-09-26",
-   "cdom": 91,
-   "cdomDate": "2026-11-04"
-  },
-  {
    "addr": "940 178th Pl NE",
    "city": "Bellevue",
    "zip": "98008",
@@ -1539,26 +1458,6 @@
    "cdomDate": "2026-11-04"
   },
   {
-   "addr": "1106 167th Ave SE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1895000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2680,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "note": "New to the tracker 2026-11-18; Redfin status Active",
-   "redfin": "https://www.redfin.com/WA/Bellevue/1106-167th-Ave-SE-98008/home/429525",
-   "lat": 47.600427,
-   "lon": -122.11706,
-   "mpr": "1547022556",
-   "cdom": 6,
-   "cdomDate": "2026-11-18",
-   "elem": "Phantom Lake",
-   "elemSrc": "bsd-2024-25"
-  },
-  {
    "addr": "2657 W Lake Sammamish Pkwy SE",
    "city": "Bellevue",
    "zip": "98008",
@@ -1576,6 +1475,26 @@
    "note": "New to the tracker 2026-11-21; Redfin First Look pre-broadcast",
    "cdomDate": "2026-11-21",
    "elem": "Spiritridge",
+   "elemSrc": "bsd-2024-25"
+  },
+  {
+   "addr": "1106 167th Ave SE",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 1895000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2680,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "note": "New to the tracker 2026-11-18; Redfin status Active",
+   "redfin": "https://www.redfin.com/WA/Bellevue/1106-167th-Ave-SE-98008/home/429525",
+   "lat": 47.600427,
+   "lon": -122.11706,
+   "mpr": "1547022556",
+   "cdom": 6,
+   "cdomDate": "2026-11-18",
+   "elem": "Phantom Lake",
    "elemSrc": "bsd-2024-25"
   },
   {
