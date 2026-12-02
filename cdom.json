@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "note": "Cumulative Days On Market as read from the Redfin MLS detail block. CDOM survives relists, unlike days-on-site counters. It is only published while a home is Active or Pending; once it closes, Redfin reverts the MLS block to the prior sold record and the field is gone, so departed homes show null.",
  "homes": {
   "3028 173rd Ct NE": {
@@ -39,8 +39,8 @@
    "group": "departed"
   },
   "14023 SE 60th St": {
-   "cdom": 138,
-   "asOf": "2026-11-04",
+   "cdom": 166,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Somerset"
   },
@@ -105,8 +105,8 @@
    "group": "departed"
   },
   "4935 116th Pl SE": {
-   "cdom": 138,
-   "asOf": "2026-11-04",
+   "cdom": 166,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Newport Heights"
   },
@@ -135,8 +135,8 @@
    "group": "departed"
   },
   "9210 166th Pl NE": {
-   "cdom": 96,
-   "asOf": "2026-11-04",
+   "cdom": 124,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -195,8 +195,8 @@
    "group": "departed"
   },
   "17615 NE 130th Ct W": {
-   "cdom": 105,
-   "asOf": "2026-11-18",
+   "cdom": 119,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -213,8 +213,8 @@
    "group": "departed"
   },
   "8290 NE 165 Ave": {
-   "cdom": 159,
-   "asOf": "2026-11-04",
+   "cdom": 187,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -273,8 +273,8 @@
    "group": "departed"
   },
   "7337 151st Ave NE": {
-   "cdom": 252,
-   "asOf": "2026-11-18",
+   "cdom": 266,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -287,7 +287,7 @@
   "11727 165th Pl NE": {
    "cdom": 228,
    "asOf": "2026-11-04",
-   "status": "Active",
+   "status": "Coming Soon",
    "group": "Redmond 98052"
   },
   "6220 145th Ave NE": {
@@ -309,8 +309,8 @@
    "group": "departed"
   },
   "16563 NE 119th Way": {
-   "cdom": 151,
-   "asOf": "2026-11-18",
+   "cdom": 165,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -371,8 +371,8 @@
   "627 166th Ave NE": {
    "cdom": 165,
    "asOf": "2026-11-04",
-   "status": "Active",
-   "group": "Bellevue 98008"
+   "status": "Sold",
+   "group": "departed"
   },
   "3027 167th Ave NE": {
    "cdom": 75,
@@ -393,16 +393,16 @@
    "group": "departed"
   },
   "16436 SE 8th St": {
-   "cdom": 102,
-   "asOf": "2026-11-04",
+   "cdom": 130,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "3020 169th Ave NE": {
    "cdom": 110,
    "asOf": "2026-11-04",
-   "status": "Active",
-   "group": "Bellevue 98008"
+   "status": "Delisted",
+   "group": "departed"
   },
   "16719 SE 4th Pl": {
    "cdom": 114,
@@ -429,8 +429,8 @@
    "group": "departed"
   },
   "17102 NE 37th Pl": {
-   "cdom": 89,
-   "asOf": "2026-11-04",
+   "cdom": 117,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -441,8 +441,8 @@
    "group": "departed"
   },
   "4200 W Lake Sammamish Pkwy SE": {
-   "cdom": 131,
-   "asOf": "2026-11-04",
+   "cdom": 159,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -453,8 +453,8 @@
    "group": "departed"
   },
   "16235 NE 51st St": {
-   "cdom": 108,
-   "asOf": "2026-11-21",
+   "cdom": 118,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -489,8 +489,8 @@
    "group": "departed"
   },
   "14203 NE 63rd Ct": {
-   "cdom": 200,
-   "asOf": "2026-11-18",
+   "cdom": 214,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -747,8 +747,8 @@
    "group": "departed"
   },
   "14115 SE 45th St": {
-   "cdom": 100,
-   "asOf": "2026-11-21",
+   "cdom": 110,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Somerset"
   },
@@ -771,8 +771,8 @@
    "group": "departed"
   },
   "14805 Old Redmond Rd": {
-   "cdom": 85,
-   "asOf": "2026-11-08",
+   "cdom": 109,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -807,14 +807,14 @@
    "group": "departed"
   },
   "14327 NE 84th Ct": {
-   "cdom": 69,
-   "asOf": "2026-11-04",
+   "cdom": 97,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "17211 NE 117th Way": {
-   "cdom": 56,
-   "asOf": "2026-11-04",
+   "cdom": 84,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -825,8 +825,8 @@
    "group": "departed"
   },
   "3040 164th Pl NE": {
-   "cdom": 95,
-   "asOf": "2026-11-04",
+   "cdom": 123,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -837,8 +837,8 @@
    "group": "departed"
   },
   "17921 NE 27th St": {
-   "cdom": 70,
-   "asOf": "2026-11-04",
+   "cdom": 98,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Audubon"
   },
@@ -891,14 +891,14 @@
    "group": "departed"
   },
   "17019 NE 118th Way": {
-   "cdom": 64,
-   "asOf": "2026-11-04",
+   "cdom": 92,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "8109 Avondale Way NE": {
-   "cdom": 73,
-   "asOf": "2026-11-24",
+   "cdom": 80,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -921,14 +921,14 @@
    "group": "departed"
   },
   "18115 NE 113th St": {
-   "cdom": 39,
-   "asOf": "2026-11-04",
+   "cdom": 67,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "18947 NE 68th St": {
-   "cdom": 74,
-   "asOf": "2026-11-18",
+   "cdom": 88,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -993,14 +993,14 @@
    "group": "departed"
   },
   "10332 186th Ct NE": {
-   "cdom": 54,
-   "asOf": "2026-11-04",
+   "cdom": 82,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "11664 168th Ct NE": {
-   "cdom": 3,
-   "asOf": "2026-11-08",
+   "cdom": 82,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1017,8 +1017,8 @@
    "group": "departed"
   },
   "2311 185th Pl NE": {
-   "cdom": 174,
-   "asOf": "2026-11-04",
+   "cdom": 202,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1029,16 +1029,16 @@
    "group": "departed"
   },
   "16042 SE 10th St": {
-   "cdom": 54,
-   "asOf": "2026-11-04",
+   "cdom": 82,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "1012 179th Pl NE": {
-   "cdom": 72,
-   "asOf": "2026-11-21",
-   "status": "Pending Inspection",
-   "group": "departed"
+   "cdom": 73,
+   "asOf": "2026-12-01",
+   "status": "Active",
+   "group": "Bellevue 98008"
   },
   "15656 Main St": {
    "cdom": 22,
@@ -1059,8 +1059,8 @@
    "group": "departed"
   },
   "13233 SE 51st Pl": {
-   "cdom": 65,
-   "asOf": "2026-11-21",
+   "cdom": 75,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Somerset"
   },
@@ -1077,14 +1077,14 @@
    "group": "departed"
   },
   "10717 166th Ct NE": {
-   "cdom": 49,
-   "asOf": "2026-11-08",
+   "cdom": 73,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "7430 143rd Ave NE": {
-   "cdom": 47,
-   "asOf": "2026-11-04",
+   "cdom": 75,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1107,14 +1107,14 @@
    "group": "departed"
   },
   "18316 NE 111th St": {
-   "cdom": 46,
-   "asOf": "2026-11-04",
+   "cdom": 74,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "12019 178th Pl NE": {
-   "cdom": 47,
-   "asOf": "2026-11-04",
+   "cdom": 75,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1155,14 +1155,14 @@
    "group": "departed"
   },
   "2925 W Lake Sammamish Pkwy NE": {
-   "cdom": 27,
-   "asOf": "2026-11-04",
+   "cdom": 49,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Audubon"
   },
   "16613 NE 18th St": {
-   "cdom": 42,
-   "asOf": "2026-11-18",
+   "cdom": 56,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -1185,8 +1185,8 @@
    "group": "departed"
   },
   "12406 SE 47th St": {
-   "cdom": 72,
-   "asOf": "2026-11-21",
+   "cdom": 82,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Newport Heights"
   },
@@ -1203,8 +1203,8 @@
    "group": "departed"
   },
   "2225 185th Pl NE": {
-   "cdom": 1,
-   "asOf": "2026-11-21",
+   "cdom": 11,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1239,20 +1239,20 @@
    "group": "departed"
   },
   "17025 NE 113th Ct": {
-   "cdom": 32,
-   "asOf": "2026-11-04",
+   "cdom": 60,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "2406 166th Ave NE": {
-   "cdom": 34,
-   "asOf": "2026-11-04",
+   "cdom": 62,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "17001 NE 35th St": {
-   "cdom": 20,
-   "asOf": "2026-11-04",
+   "cdom": 48,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -1275,8 +1275,8 @@
    "group": "departed"
   },
   "11030 SE 60th Ln": {
-   "cdom": 27,
-   "asOf": "2026-11-04",
+   "cdom": 55,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Newport Heights"
   },
@@ -1287,8 +1287,8 @@
    "group": "departed"
   },
   "5928 160th Ct NE": {
-   "cdom": 25,
-   "asOf": "2026-11-04",
+   "cdom": 53,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1299,14 +1299,14 @@
    "group": "departed"
   },
   "4038 169th Ave SE": {
-   "cdom": 26,
-   "asOf": "2026-11-04",
+   "cdom": 54,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "940 178th Pl NE": {
-   "cdom": 25,
-   "asOf": "2026-11-04",
+   "cdom": 53,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -1323,32 +1323,32 @@
    "group": "departed"
   },
   "12099 164th Ct NE": {
-   "cdom": 61,
-   "asOf": "2026-11-04",
+   "cdom": 89,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "15317 NE 108th Pl": {
-   "cdom": 18,
-   "asOf": "2026-11-04",
+   "cdom": 46,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "11929 179th Pl NE": {
-   "cdom": 18,
-   "asOf": "2026-11-04",
+   "cdom": 46,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "16717 SE 19th St": {
-   "cdom": 32,
-   "asOf": "2026-11-21",
+   "cdom": 42,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "12603 SE 26th Pl": {
-   "cdom": 31,
-   "asOf": "2026-11-21",
+   "cdom": 41,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Woodridge"
   },
@@ -1365,20 +1365,20 @@
    "group": "departed"
   },
   "17626 NE 136th St": {
-   "cdom": 26,
-   "asOf": "2026-11-18",
+   "cdom": 40,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "16237 SE 7th St": {
-   "cdom": 27,
-   "asOf": "2026-11-18",
+   "cdom": 41,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "17020 NE 129th Cir": {
-   "cdom": 45,
-   "asOf": "2026-11-21",
+   "cdom": 55,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1389,9 +1389,9 @@
    "group": "departed"
   },
   "9901 167th Ave NE": {
-   "cdom": 3,
-   "asOf": "2026-11-04",
-   "status": "First Look",
+   "cdom": 12,
+   "asOf": "2026-12-01",
+   "status": "Active",
    "group": "Redmond 98052"
   },
   "5415 159th Pl NE": {
@@ -1401,14 +1401,14 @@
    "group": "departed"
   },
   "13420 NE 111th Ct": {
-   "cdom": 5,
-   "asOf": "2026-11-04",
+   "cdom": 33,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "4924 162nd Ct NE": {
-   "cdom": 21,
-   "asOf": "2026-11-24",
+   "cdom": 28,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1425,9 +1425,9 @@
    "group": "departed"
   },
   "3516 120th Ave SE": {
-   "cdom": 2,
-   "asOf": "2026-11-08",
-   "status": "First Look",
+   "cdom": 13,
+   "asOf": "2026-12-01",
+   "status": "Active",
    "group": "Newport Heights"
   },
   "6133 141st Ct NE": {
@@ -1437,15 +1437,15 @@
    "group": "departed"
   },
   "11321 165th Ct NE": {
-   "cdom": 121,
-   "asOf": "2026-11-08",
+   "cdom": 145,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "2647 168th Ave NE": {
-   "cdom": 1,
-   "asOf": "2026-11-08",
-   "status": "First Look",
+   "cdom": 5,
+   "asOf": "2026-12-01",
+   "status": "Active",
    "group": "Bellevue 98008"
   },
   "3843 169th Ave SE": {
@@ -1455,32 +1455,32 @@
    "group": "departed"
   },
   "5537 163rd Ct NE": {
-   "cdom": 68,
-   "asOf": "2026-11-18",
+   "cdom": 82,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Redmond 98052"
   },
   "2225 169th Ave NE": {
-   "cdom": 1,
-   "asOf": "2026-11-15",
+   "cdom": 4,
+   "asOf": "2026-12-01",
    "status": "First Look",
    "group": "Bellevue 98008"
   },
   "113 174th Pl NE": {
-   "cdom": 4,
-   "asOf": "2026-11-18",
+   "cdom": 18,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "1106 167th Ave SE": {
-   "cdom": 6,
-   "asOf": "2026-11-18",
+   "cdom": 20,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   },
   "17015 NE 112th Way": {
-   "cdom": 1,
-   "asOf": "2026-11-18",
+   "cdom": 14,
+   "asOf": "2026-12-01",
    "status": "First Look",
    "group": "Redmond 98052"
   },
@@ -1492,25 +1492,25 @@
   },
   "1865 128th Ave SE": {
    "cdom": 1,
-   "asOf": "2026-11-21",
+   "asOf": "2026-12-01",
    "status": "First Look",
    "group": "Woodridge"
   },
   "16714 NE 107th St": {
-   "cdom": 1,
-   "asOf": "2026-11-21",
+   "cdom": 6,
+   "asOf": "2026-12-01",
    "status": "First Look",
    "group": "Redmond 98052"
   },
   "2657 W Lake Sammamish Pkwy SE": {
-   "cdom": 2,
-   "asOf": "2026-11-21",
+   "cdom": 12,
+   "asOf": "2026-12-01",
    "status": "First Look",
    "group": "Bellevue 98008"
   },
   "315 164th Ave NE": {
-   "cdom": 3,
-   "asOf": "2026-11-28",
+   "cdom": 6,
+   "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
   }

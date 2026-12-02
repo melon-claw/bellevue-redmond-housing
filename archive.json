@@ -1,6 +1,59 @@
 {
  "entries": [
   {
+   "date": "2026-12-01",
+   "changes": [
+    "<span class=\"cl-new\">New</span> 1 listing returned: 1012 179th Pl NE ($1,220,000).",
+    "This is a contract that fell through rather than a fresh listing. 1012 179th Pl NE went under contract at the Nov 21 refresh (Pending Inspection, at 72 cumulative days) and is back on the Redfin active page at the same $1,220,000 asking price; its cumulative-days count now reads 73. realtor.com&rsquo;s history shows it listed Sep 10 at $1,220,000 with no cut since. It is a Bellevue 98008 sweep home, and the BSD boundary file places it in the Bennett attendance area, not a target catchment.",
+    "<span class=\"cl-drop\">Price drop</span> 2 cuts worth $125,050: 17626 NE 136th St $1,648,000 -&gt; $1,598,000 (&minus;$50,000); 4924 162nd Ct NE $1,875,000 -&gt; $1,799,950 (&minus;$75,050).",
+    "Both are Redmond 98052 sweep homes and both are second cuts: 17626 NE 136th St was last cut Nov 18 and now reads 40 cumulative days; 4924 162nd Ct NE was last cut Nov 24 and reads 28. Cut flags sit on 39 of 67 actives, against 40 of 68 at the last refresh.",
+    "No homes went under contract since the last refresh.",
+    "<span class=\"cl-off\">Sold</span> 1 closed: 627 166th Ave NE ($1,419,995).",
+    "A Bellevue 98008 sweep home that had last read 165 cumulative days (Nov 4 reading). Its Redfin page now reports Sold and has lost its MLS number, and realtor.com reports it recently sold and off market, so it reads as a closing. Flagged for review: it was on the active page at the last refresh and never appeared on a pending page, so a withdrawal with the page reverting to an older sale cannot be fully ruled out.",
+    "<span class=\"cl-off\">Delisted</span> 1 left the market: 3020 169th Ave NE ($1,475,000).",
+    "A Bellevue 98008 sweep home that had last read 110 cumulative days (Nov 4 reading), with a $125,000 cut back in August. It is not on the pending page and its Redfin page has lost its MLS number and status, so it reads as a withdrawal. Flagged for review: realtor.com still reports it for sale, which may be the usual lag.",
+    "Listing details: Redfin now shows 11727 165th Pl NE as Coming Soon, and its page publishes no cumulative-days figure, so its Nov 4 reading carries forward. realtor.com reports six Redfin First Look or Coming Soon homes as off market, consistent with their pre-market status rather than a departure.",
+    "Reference homes: A and B stay off the active list (pending since August) and reference home C stays sold at $1,435,000. No change.",
+    "The 30-yr fixed is unchanged at 7.21% (Freddie Mac PMMS, Nov 25; the next survey is Thursday). Monthly refresh: ZIP typical values (Zillow ZHVI) were refetched and now run through Oct 31 for all eight Eastside ZIPs: Redmond 98052 $1,236,244 (&minus;5.2% YoY) and Bellevue 98008 $1,279,261 (&minus;6.0% YoY), with the band running from &minus;3.3% (98004) to &minus;6.7% (98033). The rent comp was re-derived at $4,819 a month, the mean of 74 single-family 4BD rentals across 98008, 98052 and 98006, up from $4,768. Every active listing&rsquo;s cumulative-days count was re-read.",
+    "Data note: realtor.com resolved all 69 addresses checked this time (67 active plus the 2 departures). The new listing&rsquo;s price history was read; the monthly price-history re-verification pass was not run, to stay under realtor.com&rsquo;s throttle.",
+    "This entry covers 3 days since the last refresh on 2026-11-28. Tracking 67 active listings across four school catchments + two ZIP sweeps."
+   ],
+   "read": {
+    "lean": "rent",
+    "headline": "A quiet three days: a fallen-through contract back on the market against one closing and one withdrawal leaves 67 homes, two Redmond sweep homes cut again, the rent comp re-derives at $4,819, and the default rent lean holds at about $221K over seven years.",
+    "points": [
+     "<strong>Inventory slipped by one.</strong> The tracker holds 67 active homes, down from 68 three days ago: 1 return against 2 departures (1 closing and 1 withdrawal). Target catchments hold at 11 (Audubon 2, Somerset 3, Woodridge 2, Newport Heights 4). 26 of 67 are under $1.5M, against 27 of 68 last time. The two ZIP sweeps hold the rest (Redmond 98052 37, Bellevue 98008 19).",
+     "<strong>Momentum came from cuts, not contracts.</strong> Two asking prices fell since the last refresh, worth $125,050 together, both second cuts on Redmond 98052 sweep homes: 17626 NE 136th St by $50,000 and 4924 162nd Ct NE by $75,050. No home went under contract, and one earlier contract, 1012 179th Pl NE in Bellevue 98008, fell through and returned at its old price. 39 of 67 actives carry a cut flag, against 40 of 68.",
+     "<strong>What pending actually says.</strong> Pending is a stock that drains on a 30&ndash;45 day escrow clock, not a weekly flow, so zero new contracts over three days says little either way. Across all 95 recorded pendings, the median home went under contract at 35 cumulative days (quartiles about 14/35/76), and 41 of 95 (43%) did so inside a month. That median is biased low, because homes still sitting have not yet added their larger numbers: 21 actives have passed 90 days, against 19 pendings that reached contract after 90, and closed homes lose their count, so the true time to contract runs longer. 40 of the 95 pendings followed a logged cut. Contracts logged Nov 18 through Nov 28 are 3&ndash;13 days into escrow, and even 14&ndash;27 days would be a normal closing timeline. One contract falling through is a single case, not evidence of deals at risk.",
+     "<strong>Time on market.</strong> This was the monthly full re-read of cumulative days. The median active listing now reads 74 days, up from a stored 47, mostly because readings dating back to Nov 4 were replaced with today&rsquo;s rather than because the market slowed sharply. 21 of 67 are past 90, and the longest-sitting is 7337 151st Ave NE at 266 days.",
+     "<strong>Financing held.</strong> The 30-yr fixed is unchanged at 7.21% (Freddie Mac PMMS, Nov 25). At $1.5M with 20% down that is about $8,154 a month in principal and interest, or $10,616 with tax and insurance. The re-derived average 4BD rent comp is $4,819 a month (as of 2026-12, 74 comps), up from $4,768.",
+     "<strong>Entry price in a strong catchment.</strong> The cheapest target-catchment home is still 17921 NE 27th St (Audubon) at $1,348,500, at 98 cumulative days. Next is 13233 SE 51st Pl (Somerset) at $1,425,000, at 75 days. Those two remain the only target homes under $1.5M. Across the whole tracker the floor is $950,000, shared by three ZIP-sweep homes outside the target catchments: 16042 SE 10th St, 315 164th Ave NE and 8109 Avondale Way NE.",
+     "<strong>Implication.</strong> On the page&rsquo;s calculator at $1.5M, 20% down, 7.21%, a $4,825 rent (the slider&rsquo;s nearest step to the $4,819 comp) and 3%/yr appreciation, renting comes out about $220,870 cheaper over seven years, with breakeven around year 16. That breakeven is highly sensitive to the appreciation assumption: at 1%/yr it moves to about year 29, and at 0% renting stays cheaper for 30 years. Both ZIP typical values (Zillow ZHVI, now both through Oct 31) are negative year over year, Redmond 98052 &minus;5.2% and Bellevue 98008 &minus;6.0%, inside an Eastside band of &minus;3.3% to &minus;6.7%, so the default 3% is an assumption, not an observation."
+    ]
+   },
+   "metrics": {
+    "active": 67,
+    "strong": 11,
+    "under15": 26,
+    "rate": 7.21,
+    "zhviRedmond": 1236244,
+    "zhviBellevue": 1279261,
+    "rent": 4819,
+    "cutsTotal": 39,
+    "new": 1,
+    "pending": 0,
+    "delisted": 1,
+    "cdomMedian": 74,
+    "cdomOver90": 21,
+    "cdomMax": 266,
+    "cdomAtContractMedian": 35,
+    "pendingStock": 95,
+    "reached90Active": 21,
+    "reached90Pending": 19,
+    "pendingCutFirst": 40
+   }
+  },
+  {
    "date": "2026-11-28",
    "changes": [
     "<span class=\"cl-new\">New</span> 1 listing: 315 164th Ave NE ($950,000).",

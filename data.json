@@ -1,99 +1,99 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
-   "val": "$1,255,271",
-   "delta": "-4.3% YoY",
+   "val": "$1,236,244",
+   "delta": "-5.2% YoY",
    "dir": "down",
    "src": "Zillow ZHVI · all homes, smoothed & seasonally adjusted",
-   "asof": "2026-09-30"
+   "asof": "2026-10-31"
   },
   {
    "lbl": "Bellevue 98008 typical value",
-   "val": "$1,291,296",
-   "delta": "-5.3% YoY",
+   "val": "$1,279,261",
+   "delta": "-6.0% YoY",
    "dir": "down",
    "src": "Zillow ZHVI · all homes, smoothed & seasonally adjusted",
-   "asof": "2026-09-30"
+   "asof": "2026-10-31"
   },
   {
    "lbl": "30-yr fixed rate",
    "val": "7.21%",
    "delta": "Freddie Mac Nov 25, 2026",
-   "dir": "down",
+   "dir": "flat",
    "src": "Freddie Mac PMMS",
    "asof": "2026-11-25"
   },
   {
    "lbl": "Avg 4BD rent",
-   "val": "$4,768/mo",
+   "val": "$4,819/mo",
    "delta": "local 4BD comps",
-   "dir": "down",
+   "dir": "up",
    "src": "Zillow Rentals · active 4BD houses, 98008 / 98052 / 98006",
-   "asof": "2026-11"
+   "asof": "2026-12"
   }
  ],
  "zhvi": {
   "src": "Zillow ZHVI · all homes, smoothed & seasonally adjusted",
-  "fetched": "2026-11-04",
+  "fetched": "2026-12-01",
   "rows": [
    {
     "zip": "98004",
     "area": "Bellevue · downtown / Clyde Hill",
-    "val": 1913485,
-    "yoy": -2.4,
-    "asof": "2026-09-30"
+    "val": 1897325,
+    "yoy": -3.3,
+    "asof": "2026-10-31"
    },
    {
     "zip": "98005",
     "area": "Bellevue · Bridle Trails",
-    "val": 1501554,
-    "yoy": -3.3,
-    "asof": "2026-09-30"
+    "val": 1495966,
+    "yoy": -4.2,
+    "asof": "2026-10-31"
    },
    {
     "zip": "98006",
     "area": "Bellevue · Somerset / Newport",
-    "val": 1532900,
-    "yoy": -4.3,
-    "asof": "2026-09-30"
+    "val": 1521619,
+    "yoy": -5.1,
+    "asof": "2026-10-31"
    },
    {
     "zip": "98007",
     "area": "Bellevue · Crossroads",
-    "val": 969833,
-    "yoy": -5.0,
-    "asof": "2026-09-30"
+    "val": 964590,
+    "yoy": -5.8,
+    "asof": "2026-10-31"
    },
    {
     "zip": "98008",
     "area": "Bellevue · Lake Hills",
-    "val": 1291296,
-    "yoy": -5.3,
-    "asof": "2026-09-30",
+    "val": 1279261,
+    "yoy": -6.0,
+    "asof": "2026-10-31",
     "core": true
    },
    {
     "zip": "98033",
     "area": "Kirkland · Moss Bay / Juanita",
-    "val": 1517845,
-    "yoy": -5.7,
-    "asof": "2026-09-30"
+    "val": 1497829,
+    "yoy": -6.7,
+    "asof": "2026-10-31"
    },
    {
     "zip": "98034",
     "area": "Kirkland · Totem Lake",
-    "val": 987904,
-    "yoy": -4.9,
-    "asof": "2026-09-30"
+    "val": 974466,
+    "yoy": -5.8,
+    "asof": "2026-10-31"
    },
    {
     "zip": "98052",
     "area": "Redmond",
-    "val": 1255271,
-    "yoy": -4.3,
-    "asof": "2026-09-30",
+    "val": 1236244,
+    "yoy": -5.2,
+    "asof": "2026-10-31",
     "core": true
    }
   ]
@@ -125,9 +125,9 @@
   },
   {
    "lbl": "Rent comps (avg)",
-   "val": "$4,768/mo",
-   "delta": "local 4BD comps · as of 2026-11",
-   "dir": "down"
+   "val": "$4,819/mo",
+   "delta": "local 4BD comps · as of 2026-12",
+   "dir": "up"
   }
  ],
  "refC": {
@@ -163,8 +163,8 @@
    "elem": "Audubon",
    "elemSrc": "redfin-attendance",
    "note": "New listing; Idylwood, remodeled kitchen and new roof, large lot",
-   "cdom": 70,
-   "cdomDate": "2026-11-04",
+   "cdom": 98,
+   "cdomDate": "2026-12-01",
    "cut": 50000,
    "cutDate": "2026-10-25"
   },
@@ -185,8 +185,8 @@
    "elem": "Audubon",
    "elemSrc": "redfin-attendance",
    "note": "New listing; First Look pre-broadcast, West Lake Sammamish corridor",
-   "cdom": 27,
-   "cdomDate": "2026-11-04"
+   "cdom": 49,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "13233 SE 51st Pl",
@@ -205,8 +205,8 @@
    "elem": "Somerset",
    "elemSrc": "bsd-2024-25",
    "note": "",
-   "cdom": 65,
-   "cdomDate": "2026-11-21",
+   "cdom": 75,
+   "cdomDate": "2026-12-01",
    "cut": 70000,
    "cutDate": "2026-11-21"
   },
@@ -227,8 +227,8 @@
    "elem": "Somerset",
    "elemSrc": "bsd-2024-25",
    "note": "New listing; Somerset",
-   "cdom": 100,
-   "cdomDate": "2026-11-21",
+   "cdom": 110,
+   "cdomDate": "2026-12-01",
    "cut": 70000,
    "cutDate": "2026-11-21"
   },
@@ -251,8 +251,8 @@
    "note": "$200k+ upgrades",
    "cut": 119050,
    "cutDate": "2026-09-26",
-   "cdom": 138,
-   "cdomDate": "2026-11-04"
+   "cdom": 166,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "12603 SE 26th Pl",
@@ -266,8 +266,8 @@
    "school": "Woodridge",
    "redfin": "https://www.redfin.com/WA/Bellevue/12603-SE-26th-Pl-98005/home/509276",
    "note": "New listing; Woodridge, 1958 build on a 9,853 sqft lot, southwest exposure",
-   "cdom": 31,
-   "cdomDate": "2026-11-21",
+   "cdom": 41,
+   "cdomDate": "2026-12-01",
    "lat": 47.586635,
    "lon": -122.171722,
    "elem": "Woodridge",
@@ -292,7 +292,7 @@
    "lon": -122.170439,
    "cdom": 1,
    "note": "New to the tracker 2026-11-21; Redfin First Look pre-broadcast",
-   "cdomDate": "2026-11-21",
+   "cdomDate": "2026-12-01",
    "elem": "Woodridge",
    "elemSrc": "bsd-2024-25"
   },
@@ -310,8 +310,8 @@
    "lat": 47.57868,
    "lon": -122.177455,
    "note": "New listing; Redfin First Look, 6 bd / 4 ba, 3,320 sqft",
-   "cdom": 2,
-   "cdomDate": "2026-11-08",
+   "cdom": 13,
+   "cdomDate": "2026-12-01",
    "elem": "Newport Heights",
    "elemSrc": "bsd-2024-25",
    "mpr": "1989066092"
@@ -330,8 +330,8 @@
    "mpr": "2725905090",
    "lat": 47.562146,
    "lon": -122.174291,
-   "cdom": 72,
-   "cdomDate": "2026-11-21",
+   "cdom": 82,
+   "cdomDate": "2026-12-01",
    "elem": "Newport Heights",
    "elemSrc": "bsd-2024-25",
    "cut": 100000,
@@ -356,8 +356,8 @@
    "note": "Lake Washington views",
    "cut": 27000,
    "cutDate": "2026-10-04",
-   "cdom": 138,
-   "cdomDate": "2026-11-04"
+   "cdom": 166,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "11030 SE 60th Ln",
@@ -374,8 +374,8 @@
    "mpr": "9865481066",
    "lat": 47.550135,
    "lon": -122.194192,
-   "cdom": 27,
-   "cdomDate": "2026-11-04",
+   "cdom": 55,
+   "cdomDate": "2026-12-01",
    "elem": "Newport Heights",
    "elemSrc": "bsd-2024-25",
    "cut": 60000,
@@ -396,8 +396,8 @@
    "lat": 47.676104,
    "lon": -122.107953,
    "note": "Back on market after a pending (Nov 18) fell through; listed Sep 1 at $1,000,000",
-   "cdom": 73,
-   "cdomDate": "2026-11-24",
+   "cdom": 80,
+   "cdomDate": "2026-12-01",
    "list0": 1000000,
    "list0Date": "2026-09-01"
   },
@@ -416,8 +416,8 @@
    "lat": 47.656709,
    "lon": -122.123234,
    "note": "Back on market after an earlier listing campaign",
-   "cdom": 108,
-   "cdomDate": "2026-11-21",
+   "cdom": 118,
+   "cdomDate": "2026-12-01",
    "cut": 93000,
    "cutDate": "2026-11-21"
   },
@@ -436,8 +436,8 @@
    "mpr": "2378138795",
    "lat": 47.688499,
    "lon": -122.117048,
-   "cdom": 3,
-   "cdomDate": "2026-11-04"
+   "cdom": 12,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "14327 NE 84th Ct",
@@ -454,8 +454,8 @@
    "lat": 47.677716,
    "lon": -122.148462,
    "note": "New listing",
-   "cdom": 69,
-   "cdomDate": "2026-11-04",
+   "cdom": 97,
+   "cdomDate": "2026-12-01",
    "cut": 150000,
    "cutDate": "2026-10-04"
   },
@@ -476,8 +476,8 @@
    "note": "Large corner lot, quiet dead-end street",
    "cut": 64125,
    "cutDate": "2026-09-14",
-   "cdom": 96,
-   "cdomDate": "2026-11-04"
+   "cdom": 124,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "16714 NE 107th St",
@@ -493,9 +493,9 @@
    "mpr": "2762958809",
    "lat": 47.695962,
    "lon": -122.116566,
-   "cdom": 1,
+   "cdom": 6,
    "note": "New to the tracker 2026-11-21; Redfin First Look pre-broadcast",
-   "cdomDate": "2026-11-21"
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "5928 160th Ct NE",
@@ -512,8 +512,8 @@
    "mpr": "1792476689",
    "lat": 47.6612,
    "lon": -122.127277,
-   "cdom": 25,
-   "cdomDate": "2026-11-04"
+   "cdom": 53,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "10717 166th Ct NE",
@@ -530,8 +530,8 @@
    "lat": 47.696435,
    "lon": -122.1184,
    "note": "",
-   "cdom": 49,
-   "cdomDate": "2026-11-08",
+   "cdom": 73,
+   "cdomDate": "2026-12-01",
    "cut": 54000,
    "cutDate": "2026-11-08"
   },
@@ -550,8 +550,8 @@
    "lat": 47.662945,
    "lon": -122.150839,
    "note": "New listing",
-   "cdom": 200,
-   "cdomDate": "2026-11-18",
+   "cdom": 214,
+   "cdomDate": "2026-12-01",
    "cut": 51000,
    "cutDate": "2026-11-18"
   },
@@ -570,8 +570,8 @@
    "mpr": "2723270029",
    "lat": 47.700102,
    "lon": -122.160883,
-   "cdom": 5,
-   "cdomDate": "2026-11-04"
+   "cdom": 33,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "17615 NE 130th Ct W",
@@ -590,8 +590,8 @@
    "note": "New listing; English Hills cul-de-sac, remodeled kitchen",
    "cut": 40000,
    "cutDate": "2026-11-18",
-   "cdom": 105,
-   "cdomDate": "2026-11-18"
+   "cdom": 119,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "7430 143rd Ave NE",
@@ -608,8 +608,8 @@
    "lat": 47.671656,
    "lon": -122.14838,
    "note": "",
-   "cdom": 47,
-   "cdomDate": "2026-11-04",
+   "cdom": 75,
+   "cdomDate": "2026-12-01",
    "cut": 31800,
    "cutDate": "2026-10-04"
   },
@@ -628,8 +628,8 @@
    "lat": 47.676507,
    "lon": -122.120025,
    "note": "Land/development value",
-   "cdom": 159,
-   "cdomDate": "2026-11-04"
+   "cdom": 187,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "2225 185th Pl NE",
@@ -645,9 +645,9 @@
    "mpr": "2526558374",
    "lat": 47.629894,
    "lon": -122.093402,
-   "cdom": 1,
+   "cdom": 11,
    "note": "New to the tracker 2026-11-21; Redfin status Active",
-   "cdomDate": "2026-11-21",
+   "cdomDate": "2026-12-01",
    "elem": "Bennett",
    "elemSrc": "bsd-2024-25",
    "elemFlag": "district-mismatch"
@@ -656,7 +656,7 @@
    "addr": "17626 NE 136th St",
    "city": "Redmond",
    "zip": "98052",
-   "price": 1648000,
+   "price": 1598000,
    "beds": 4,
    "baths": 3,
    "sqft": 2840,
@@ -664,13 +664,13 @@
    "school": "Redmond 98052",
    "redfin": "https://www.redfin.com/WA/Redmond/17626-NE-136th-St-98052/home/451224",
    "note": "New listing; English Hill, second primary suite on the main floor, 15,010 sqft lot",
-   "cdom": 26,
-   "cdomDate": "2026-11-18",
+   "cdom": 40,
+   "cdomDate": "2026-12-01",
    "lat": 47.722018,
    "lon": -122.103871,
    "mpr": "2853422328",
    "cut": 50000,
-   "cutDate": "2026-11-18"
+   "cutDate": "2026-12-01"
   },
   {
    "addr": "16563 NE 119th Way",
@@ -689,8 +689,8 @@
    "note": "New listing",
    "cut": 49950,
    "cutDate": "2026-11-18",
-   "cdom": 151,
-   "cdomDate": "2026-11-18"
+   "cdom": 165,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "11664 168th Ct NE",
@@ -707,8 +707,8 @@
    "lat": 47.704335,
    "lon": -122.115493,
    "note": "New listing",
-   "cdom": 3,
-   "cdomDate": "2026-11-08",
+   "cdom": 82,
+   "cdomDate": "2026-12-01",
    "cut": 90000,
    "cutDate": "2026-11-08"
   },
@@ -729,8 +729,8 @@
    "note": "New listing; Redmond, Old Redmond Rd corridor",
    "cut": 80000,
    "cutDate": "2026-11-08",
-   "cdom": 85,
-   "cdomDate": "2026-11-08"
+   "cdom": 109,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "18316 NE 111th St",
@@ -747,8 +747,8 @@
    "lat": 47.699017,
    "lon": -122.095552,
    "note": "",
-   "cdom": 46,
-   "cdomDate": "2026-11-04",
+   "cdom": 74,
+   "cdomDate": "2026-12-01",
    "cut": 35500,
    "cutDate": "2026-11-04"
   },
@@ -767,8 +767,8 @@
    "lat": 47.705837,
    "lon": -122.113183,
    "note": "New listing",
-   "cdom": 64,
-   "cdomDate": "2026-11-04",
+   "cdom": 92,
+   "cdomDate": "2026-12-01",
    "cut": 95000,
    "cutDate": "2026-11-04"
   },
@@ -787,8 +787,8 @@
    "lat": 47.670758,
    "lon": -122.139931,
    "note": "Back on the market Sep 2026 at $1,749,000 after being recorded as closed Aug 29 at $1,825,000; 6BD/5.5BA, 3,770 sqft; 182 cumulative days",
-   "cdom": 252,
-   "cdomDate": "2026-11-18",
+   "cdom": 266,
+   "cdomDate": "2026-12-01",
    "cut": 25000,
    "cutDate": "2026-11-18"
   },
@@ -807,8 +807,8 @@
    "lat": 47.665761,
    "lon": -122.085215,
    "note": "Redmond 98052 sweep · east Redmond near Bear Creek",
-   "cdom": 74,
-   "cdomDate": "2026-11-18",
+   "cdom": 88,
+   "cdomDate": "2026-12-01",
    "cut": 47000,
    "cutDate": "2026-11-18"
   },
@@ -827,8 +827,8 @@
    "lat": 47.693327,
    "lon": -122.09465,
    "note": "New listing",
-   "cdom": 54,
-   "cdomDate": "2026-11-04",
+   "cdom": 82,
+   "cdomDate": "2026-12-01",
    "cut": 35000,
    "cutDate": "2026-10-11"
   },
@@ -847,8 +847,8 @@
    "mpr": "1393896248",
    "lat": 47.704815,
    "lon": -122.109433,
-   "cdom": 56,
-   "cdomDate": "2026-11-04",
+   "cdom": 84,
+   "cdomDate": "2026-12-01",
    "cut": 24000,
    "cutDate": "2026-11-04"
   },
@@ -866,8 +866,8 @@
    "lat": 47.71523,
    "lon": -122.111074,
    "note": "New listing; English Hill, landscaped lot just under an acre, 4,620 sqft",
-   "cdom": 45,
-   "cdomDate": "2026-11-21",
+   "cdom": 55,
+   "cdomDate": "2026-12-01",
    "mpr": "1486560567",
    "cut": 95000,
    "cutDate": "2026-11-21"
@@ -886,9 +886,29 @@
    "note": "New listing; Valley Estates, updated, private 1.06-acre lot",
    "lat": 47.697274,
    "lon": -122.133718,
-   "cdom": 18,
-   "cdomDate": "2026-11-04",
+   "cdom": 46,
+   "cdomDate": "2026-12-01",
    "mpr": "2296191691"
+  },
+  {
+   "addr": "4924 162nd Ct NE",
+   "city": "Redmond",
+   "zip": "98052",
+   "price": 1799950,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2900,
+   "sd": "LWSD",
+   "school": "Redmond 98052",
+   "redfin": "https://www.redfin.com/WA/Redmond/4924-162nd-Ct-NE-98052/home/505475",
+   "note": "New listing Nov 3",
+   "mpr": "1365425435",
+   "lat": 47.654596,
+   "lon": -122.124593,
+   "cdom": 28,
+   "cdomDate": "2026-12-01",
+   "cut": 75050,
+   "cutDate": "2026-12-01"
   },
   {
    "addr": "11929 179th Pl NE",
@@ -904,8 +924,8 @@
    "note": "New listing; Monticello Estates, quiet cul-de-sac",
    "lat": 47.707258,
    "lon": -122.100973,
-   "cdom": 18,
-   "cdomDate": "2026-11-04",
+   "cdom": 46,
+   "cdomDate": "2026-12-01",
    "mpr": "2175568285"
   },
   {
@@ -923,8 +943,8 @@
    "lat": 47.700605,
    "lon": -122.111832,
    "mpr": "1460759236",
-   "cdom": 1,
-   "cdomDate": "2026-11-18"
+   "cdom": 14,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "18115 NE 113th St",
@@ -941,30 +961,10 @@
    "lat": 47.700385,
    "lon": -122.098135,
    "note": "Redmond 98052 sweep · First Look (pre-market) listing; MLS block carries no CDOM yet, on-market date Sep 4",
-   "cdom": 39,
-   "cdomDate": "2026-11-04",
+   "cdom": 67,
+   "cdomDate": "2026-12-01",
    "cut": 100000,
    "cutDate": "2026-10-11"
-  },
-  {
-   "addr": "4924 162nd Ct NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1875000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2900,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/4924-162nd-Ct-NE-98052/home/505475",
-   "note": "New listing Nov 3",
-   "mpr": "1365425435",
-   "lat": 47.654596,
-   "lon": -122.124593,
-   "cdom": 21,
-   "cdomDate": "2026-11-24",
-   "cut": 75000,
-   "cutDate": "2026-11-24"
   },
   {
    "addr": "12019 178th Pl NE",
@@ -981,8 +981,8 @@
    "lat": 47.707791,
    "lon": -122.102017,
    "note": "",
-   "cdom": 47,
-   "cdomDate": "2026-11-04",
+   "cdom": 75,
+   "cdomDate": "2026-12-01",
    "cut": 75000,
    "cutDate": "2026-10-25"
   },
@@ -1018,8 +1018,8 @@
    "note": "New to the tracker this refresh",
    "lat": 47.701318,
    "lon": -122.112185,
-   "cdom": 32,
-   "cdomDate": "2026-11-04",
+   "cdom": 60,
+   "cdomDate": "2026-12-01",
    "mpr": "1448678590",
    "cut": 100099,
    "cutDate": "2026-11-04"
@@ -1042,8 +1042,8 @@
    "elemSrc": "bsd-2024-25",
    "elemFlag": "district-mismatch",
    "note": "New listing",
-   "cdom": 174,
-   "cdomDate": "2026-11-04"
+   "cdom": 202,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "11321 165th Ct NE",
@@ -1059,8 +1059,8 @@
    "lat": 47.702185,
    "lon": -122.120951,
    "note": "New to the tracker at 121 cumulative days; 4 bd / 3 ba, 3,460 sqft",
-   "cdom": 121,
-   "cdomDate": "2026-11-08",
+   "cdom": 145,
+   "cdomDate": "2026-12-01",
    "mpr": "1670425133"
   },
   {
@@ -1078,8 +1078,8 @@
    "mpr": "2006028972",
    "lat": 47.707816,
    "lon": -122.120573,
-   "cdom": 61,
-   "cdomDate": "2026-11-04",
+   "cdom": 89,
+   "cdomDate": "2026-12-01",
    "list0": 2285000,
    "list0Date": "2026-09-09"
   },
@@ -1098,8 +1098,8 @@
    "lat": 47.658297,
    "lon": -122.122671,
    "mpr": "2700790810",
-   "cdom": 68,
-   "cdomDate": "2026-11-18"
+   "cdom": 82,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "16042 SE 10th St",
@@ -1120,8 +1120,8 @@
    "note": "New listing",
    "cut": 50000,
    "cutDate": "2026-09-26",
-   "cdom": 54,
-   "cdomDate": "2026-11-04"
+   "cdom": 82,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "315 164th Ave NE",
@@ -1134,13 +1134,14 @@
    "sd": "BSD",
    "school": "Bellevue 98008",
    "redfin": "https://www.redfin.com/WA/Bellevue/315-164th-Ave-NE-98008/home/501124",
-   "lat": 47.613127,
-   "lon": -122.12178,
+   "lat": 47.613134,
+   "lon": -122.121784,
    "note": "New Nov 25; public records show a sale in Aug 2026 for $517,000",
-   "cdom": 3,
-   "cdomDate": "2026-11-28",
+   "cdom": 6,
+   "cdomDate": "2026-12-01",
    "elem": "Phantom Lake",
-   "elemSrc": "bsd-2024-25"
+   "elemSrc": "bsd-2024-25",
+   "mpr": "2680710612"
   },
   {
    "addr": "2647 168th Ave NE",
@@ -1156,8 +1157,8 @@
    "lat": 47.63441,
    "lon": -122.117421,
    "note": "New listing; Redfin First Look, 4 bd / 2.5 ba, 1,860 sqft",
-   "cdom": 1,
-   "cdomDate": "2026-11-08",
+   "cdom": 5,
+   "cdomDate": "2026-12-01",
    "elem": "Ardmore",
    "elemSrc": "bsd-2024-25",
    "mpr": "1967282666"
@@ -1179,8 +1180,8 @@
    "elem": "Sherwood Forest",
    "elemSrc": "bsd-2024-25",
    "note": "New listing; First Look pre-broadcast, Sherwood Forest area",
-   "cdom": 42,
-   "cdomDate": "2026-11-18",
+   "cdom": 56,
+   "cdomDate": "2026-12-01",
    "cut": 55000,
    "cutDate": "2026-11-18"
   },
@@ -1196,8 +1197,8 @@
    "school": "Bellevue 98008",
    "redfin": "https://www.redfin.com/WA/Bellevue/16237-SE-7th-St-98008/home/425668",
    "note": "New listing; renovated two-story, 5 bd / 2 ba, 1956 build",
-   "cdom": 27,
-   "cdomDate": "2026-11-18",
+   "cdom": 41,
+   "cdomDate": "2026-12-01",
    "lat": 47.603294,
    "lon": -122.1241,
    "elem": "Phantom Lake",
@@ -1205,6 +1206,26 @@
    "mpr": "2508392893",
    "cut": 52000,
    "cutDate": "2026-11-18"
+  },
+  {
+   "addr": "1012 179th Pl NE",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 1220000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1820,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "redfin": "https://www.redfin.com/WA/Bellevue/1012-179th-Pl-NE-98008/home/505267",
+   "mpr": "1547486715",
+   "lat": 47.619363,
+   "lon": -122.100666,
+   "note": "Back on market after a pending (Nov 21) fell through; listed Sep 10 at $1,220,000, no cut since",
+   "cdom": 73,
+   "cdomDate": "2026-12-01",
+   "elem": "Bennett",
+   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "2406 166th Ave NE",
@@ -1220,8 +1241,8 @@
    "note": "New to the tracker this refresh",
    "lat": 47.631581,
    "lon": -122.11911,
-   "cdom": 34,
-   "cdomDate": "2026-11-04",
+   "cdom": 62,
+   "cdomDate": "2026-12-01",
    "elem": "Ardmore",
    "elemSrc": "bsd-2024-25",
    "mpr": "1419129510"
@@ -1241,8 +1262,8 @@
    "mpr": "2563894997",
    "lat": 47.573336,
    "lon": -122.114583,
-   "cdom": 26,
-   "cdomDate": "2026-11-04",
+   "cdom": 54,
+   "cdomDate": "2026-12-01",
    "elem": "Spiritridge",
    "elemSrc": "bsd-2024-25"
   },
@@ -1261,8 +1282,8 @@
    "lat": 47.630266,
    "lon": -122.114744,
    "mpr": "1907491463",
-   "cdom": 1,
-   "cdomDate": "2026-11-15",
+   "cdom": 4,
+   "cdomDate": "2026-12-01",
    "elem": "Sherwood Forest",
    "elemSrc": "bsd-2024-25"
   },
@@ -1285,8 +1306,8 @@
    "note": "Fully renovated, EV outlet, tankless",
    "cut": 70000,
    "cutDate": "2026-10-21",
-   "cdom": 102,
-   "cdomDate": "2026-11-04"
+   "cdom": 130,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "3040 164th Pl NE",
@@ -1307,49 +1328,8 @@
    "note": "New listing; Bellevue 98008",
    "cut": 75012,
    "cutDate": "2026-10-18",
-   "cdom": 95,
-   "cdomDate": "2026-11-04"
-  },
-  {
-   "addr": "627 166th Ave NE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1419995,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1710,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/627-166th-Ave-NE-98008/home/501179",
-   "mpr": "2814216630",
-   "lat": 47.615901,
-   "lon": -122.119252,
-   "cdom": 165,
-   "cdomDate": "2026-11-04",
-   "elem": "Bennett",
-   "elemSrc": "bsd-2024-25"
-  },
-  {
-   "addr": "3020 169th Ave NE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1475000,
-   "beds": 5,
-   "baths": 3,
-   "sqft": 2850,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/3020-169th-Ave-NE-98008/home/431544",
-   "mpr": "2786425164",
-   "lat": 47.637404,
-   "lon": -122.113805,
-   "elem": "Ardmore",
-   "elemSrc": "bsd-2024-25",
-   "note": "Renovated — new roof, refinished hardwoods",
-   "cut": 125000,
-   "cutDate": "2026-08-11",
-   "cdom": 110,
-   "cdomDate": "2026-11-04"
+   "cdom": 123,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "16717 SE 19th St",
@@ -1365,8 +1345,8 @@
    "lat": 47.593269,
    "lon": -122.116105,
    "note": "New listing Oct 20; renovated 1988 rambler across from Weowna Park; Opendoor-owned (bought Sep 2026 for $1,645,496)",
-   "cdom": 32,
-   "cdomDate": "2026-11-21",
+   "cdom": 42,
+   "cdomDate": "2026-12-01",
    "elem": "Spiritridge",
    "elemSrc": "bsd-2024-25",
    "mpr": "1392038912",
@@ -1388,8 +1368,8 @@
    "mpr": "1695842432",
    "lat": 47.618747,
    "lon": -122.102005,
-   "cdom": 25,
-   "cdomDate": "2026-11-04",
+   "cdom": 53,
+   "cdomDate": "2026-12-01",
    "elem": "Bennett",
    "elemSrc": "bsd-2024-25"
   },
@@ -1407,8 +1387,8 @@
    "note": "New to the tracker this refresh",
    "lat": 47.641321,
    "lon": -122.113012,
-   "cdom": 20,
-   "cdomDate": "2026-11-04",
+   "cdom": 48,
+   "cdomDate": "2026-12-01",
    "elem": "Ardmore",
    "elemSrc": "bsd-2024-25",
    "mpr": "1193784098",
@@ -1430,8 +1410,8 @@
    "lat": 47.611109,
    "lon": -122.111193,
    "mpr": "2907697467",
-   "cdom": 4,
-   "cdomDate": "2026-11-18",
+   "cdom": 18,
+   "cdomDate": "2026-12-01",
    "elem": "Bennett",
    "elemSrc": "bsd-2024-25"
   },
@@ -1454,8 +1434,8 @@
    "note": "New listing; Burnstead rambler, main-floor primary suite",
    "cut": 100000,
    "cutDate": "2026-09-08",
-   "cdom": 89,
-   "cdomDate": "2026-11-04"
+   "cdom": 117,
+   "cdomDate": "2026-12-01"
   },
   {
    "addr": "2657 W Lake Sammamish Pkwy SE",
@@ -1471,9 +1451,9 @@
    "mpr": "1735691280",
    "lat": 47.585633,
    "lon": -122.111731,
-   "cdom": 2,
+   "cdom": 12,
    "note": "New to the tracker 2026-11-21; Redfin First Look pre-broadcast",
-   "cdomDate": "2026-11-21",
+   "cdomDate": "2026-12-01",
    "elem": "Spiritridge",
    "elemSrc": "bsd-2024-25"
   },
@@ -1492,8 +1472,8 @@
    "lat": 47.600427,
    "lon": -122.11706,
    "mpr": "1547022556",
-   "cdom": 6,
-   "cdomDate": "2026-11-18",
+   "cdom": 20,
+   "cdomDate": "2026-12-01",
    "elem": "Phantom Lake",
    "elemSrc": "bsd-2024-25"
   },
@@ -1514,8 +1494,8 @@
    "note": "New listing; 1.52 acres, two tax parcels, SR-4 zoning",
    "cut": 94000,
    "cutDate": "2026-09-26",
-   "cdom": 131,
-   "cdomDate": "2026-11-04"
+   "cdom": 159,
+   "cdomDate": "2026-12-01"
   }
  ]
 }
