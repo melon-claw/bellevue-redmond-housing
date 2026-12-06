@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -20,10 +20,10 @@
   {
    "lbl": "30-yr fixed rate",
    "val": "7.21%",
-   "delta": "Freddie Mac Nov 25, 2026",
+   "delta": "Freddie Mac Dec 3, 2026",
    "dir": "flat",
    "src": "Freddie Mac PMMS",
-   "asof": "2026-11-25"
+   "asof": "2026-12-03"
   },
   {
    "lbl": "Avg 4BD rent",
@@ -192,7 +192,7 @@
    "addr": "13233 SE 51st Pl",
    "city": "Bellevue",
    "zip": "98006",
-   "price": 1425000,
+   "price": 1399000,
    "beds": 4,
    "baths": 2.5,
    "sqft": 2550,
@@ -205,10 +205,10 @@
    "elem": "Somerset",
    "elemSrc": "bsd-2024-25",
    "note": "",
-   "cdom": 75,
-   "cdomDate": "2026-12-01",
-   "cut": 70000,
-   "cutDate": "2026-11-21"
+   "cdom": 79,
+   "cdomDate": "2026-12-05",
+   "cut": 26000,
+   "cutDate": "2026-12-05"
   },
   {
    "addr": "14115 SE 45th St",
@@ -297,26 +297,6 @@
    "elemSrc": "bsd-2024-25"
   },
   {
-   "addr": "3516 120th Ave SE",
-   "city": "Bellevue",
-   "zip": "98006",
-   "price": 1595000,
-   "beds": 6,
-   "baths": 4,
-   "sqft": 3320,
-   "sd": "BSD",
-   "school": "Newport Heights",
-   "redfin": "https://www.redfin.com/WA/Bellevue/3516-120th-Ave-SE-98006/home/234979",
-   "lat": 47.57868,
-   "lon": -122.177455,
-   "note": "New listing; Redfin First Look, 6 bd / 4 ba, 3,320 sqft",
-   "cdom": 13,
-   "cdomDate": "2026-12-01",
-   "elem": "Newport Heights",
-   "elemSrc": "bsd-2024-25",
-   "mpr": "1989066092"
-  },
-  {
    "addr": "12406 SE 47th St",
    "city": "Bellevue",
    "zip": "98006",
@@ -358,28 +338,6 @@
    "cutDate": "2026-10-04",
    "cdom": 166,
    "cdomDate": "2026-12-01"
-  },
-  {
-   "addr": "11030 SE 60th Ln",
-   "city": "Bellevue",
-   "zip": "98006",
-   "price": 1790000,
-   "beds": 4,
-   "baths": 3.5,
-   "sqft": 3400,
-   "sd": "BSD",
-   "school": "Newport Heights",
-   "note": "New listing; Newport Heights catchment, 4 bd / 3.5 ba, 3,400 sqft",
-   "redfin": "https://www.redfin.com/WA/Bellevue/11030-SE-60th-Ln-98006/home/176358624",
-   "mpr": "9865481066",
-   "lat": 47.550135,
-   "lon": -122.194192,
-   "cdom": 55,
-   "cdomDate": "2026-12-01",
-   "elem": "Newport Heights",
-   "elemSrc": "bsd-2024-25",
-   "cut": 60000,
-   "cutDate": "2026-11-04"
   },
   {
    "addr": "8109 Avondale Way NE",
@@ -516,26 +474,6 @@
    "cdomDate": "2026-12-01"
   },
   {
-   "addr": "10717 166th Ct NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1295000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 1820,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/10717-166th-Ct-NE-98052/home/324148",
-   "mpr": "2990399857",
-   "lat": 47.696435,
-   "lon": -122.1184,
-   "note": "",
-   "cdom": 73,
-   "cdomDate": "2026-12-01",
-   "cut": 54000,
-   "cutDate": "2026-11-08"
-  },
-  {
    "addr": "14203 NE 63rd Ct",
    "city": "Redmond",
    "zip": "98052",
@@ -592,6 +530,24 @@
    "cutDate": "2026-11-18",
    "cdom": 119,
    "cdomDate": "2026-12-01"
+  },
+  {
+   "addr": "6632 147th Ct NE",
+   "city": "Redmond",
+   "zip": "98052",
+   "price": 1390000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 1910,
+   "sd": "LWSD",
+   "school": "Redmond 98052",
+   "redfin": "https://www.redfin.com/WA/Redmond/6632-147th-Ct-NE-98052/home/515635",
+   "mpr": "9473709548",
+   "lat": 47.665925,
+   "lon": -122.143476,
+   "note": "New listing; listed Dec 3 at $1,390,000, no prior campaign on record",
+   "cdom": 2,
+   "cdomDate": "2026-12-05"
   },
   {
    "addr": "7430 143rd Ave NE",
@@ -1268,26 +1224,6 @@
    "elemSrc": "bsd-2024-25"
   },
   {
-   "addr": "2225 169th Ave NE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1325000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2140,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "note": "New to the tracker 2026-11-18; Redfin status First Look",
-   "redfin": "https://www.redfin.com/WA/Bellevue/2225-169th-Ave-NE-98008/home/432022",
-   "lat": 47.630266,
-   "lon": -122.114744,
-   "mpr": "1907491463",
-   "cdom": 4,
-   "cdomDate": "2026-12-01",
-   "elem": "Sherwood Forest",
-   "elemSrc": "bsd-2024-25"
-  },
-  {
    "addr": "16436 SE 8th St",
    "city": "Bellevue",
    "zip": "98008",
@@ -1357,7 +1293,7 @@
    "addr": "940 178th Pl NE",
    "city": "Bellevue",
    "zip": "98008",
-   "price": 1599950,
+   "price": 1499000,
    "beds": 4,
    "baths": 3,
    "sqft": 2740,
@@ -1368,10 +1304,12 @@
    "mpr": "1695842432",
    "lat": 47.618747,
    "lon": -122.102005,
-   "cdom": 53,
-   "cdomDate": "2026-12-01",
+   "cdom": 57,
+   "cdomDate": "2026-12-05",
    "elem": "Bennett",
-   "elemSrc": "bsd-2024-25"
+   "elemSrc": "bsd-2024-25",
+   "cut": 100950,
+   "cutDate": "2026-12-05"
   },
   {
    "addr": "17001 NE 35th St",
@@ -1438,6 +1376,26 @@
    "cdomDate": "2026-12-01"
   },
   {
+   "addr": "4200 W Lake Sammamish Pkwy SE",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 1799000,
+   "beds": 4,
+   "baths": 3.5,
+   "sqft": 3718,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "redfin": "https://www.redfin.com/WA/Bellevue/4200-W-Lake-Sammamish-Pkwy-SE-98008/home/326383",
+   "mpr": "2439466644",
+   "lat": 47.570277,
+   "lon": -122.100863,
+   "note": "New listing; 1.52 acres, two tax parcels, SR-4 zoning",
+   "cut": 100000,
+   "cutDate": "2026-12-05",
+   "cdom": 163,
+   "cdomDate": "2026-12-05"
+  },
+  {
    "addr": "2657 W Lake Sammamish Pkwy SE",
    "city": "Bellevue",
    "zip": "98008",
@@ -1476,26 +1434,6 @@
    "cdomDate": "2026-12-01",
    "elem": "Phantom Lake",
    "elemSrc": "bsd-2024-25"
-  },
-  {
-   "addr": "4200 W Lake Sammamish Pkwy SE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1899000,
-   "beds": 4,
-   "baths": 3.5,
-   "sqft": 3718,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/4200-W-Lake-Sammamish-Pkwy-SE-98008/home/326383",
-   "mpr": "2439466644",
-   "lat": 47.570277,
-   "lon": -122.100863,
-   "note": "New listing; 1.52 acres, two tax parcels, SR-4 zoning",
-   "cut": 94000,
-   "cutDate": "2026-09-26",
-   "cdom": 159,
-   "cdomDate": "2026-12-01"
   }
  ]
 }

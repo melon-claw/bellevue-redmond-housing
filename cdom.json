@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "note": "Cumulative Days On Market as read from the Redfin MLS detail block. CDOM survives relists, unlike days-on-site counters. It is only published while a home is Active or Pending; once it closes, Redfin reverts the MLS block to the prior sold record and the field is gone, so departed homes show null.",
  "homes": {
   "3028 173rd Ct NE": {
@@ -441,8 +441,8 @@
    "group": "departed"
   },
   "4200 W Lake Sammamish Pkwy SE": {
-   "cdom": 159,
-   "asOf": "2026-12-01",
+   "cdom": 163,
+   "asOf": "2026-12-05",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -1059,8 +1059,8 @@
    "group": "departed"
   },
   "13233 SE 51st Pl": {
-   "cdom": 75,
-   "asOf": "2026-12-01",
+   "cdom": 79,
+   "asOf": "2026-12-05",
    "status": "Active",
    "group": "Somerset"
   },
@@ -1077,10 +1077,10 @@
    "group": "departed"
   },
   "10717 166th Ct NE": {
-   "cdom": 73,
-   "asOf": "2026-12-01",
-   "status": "Active",
-   "group": "Redmond 98052"
+   "cdom": 76,
+   "asOf": "2026-12-05",
+   "status": "Pending",
+   "group": "departed"
   },
   "7430 143rd Ave NE": {
    "cdom": 75,
@@ -1275,10 +1275,10 @@
    "group": "departed"
   },
   "11030 SE 60th Ln": {
-   "cdom": 55,
-   "asOf": "2026-12-01",
-   "status": "Active",
-   "group": "Newport Heights"
+   "cdom": 58,
+   "asOf": "2026-12-05",
+   "status": "Pending Inspection",
+   "group": "departed"
   },
   "7003 134th Ave NE": {
    "cdom": 36,
@@ -1305,8 +1305,8 @@
    "group": "Bellevue 98008"
   },
   "940 178th Pl NE": {
-   "cdom": 53,
-   "asOf": "2026-12-01",
+   "cdom": 57,
+   "asOf": "2026-12-05",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -1427,8 +1427,8 @@
   "3516 120th Ave SE": {
    "cdom": 13,
    "asOf": "2026-12-01",
-   "status": "Active",
-   "group": "Newport Heights"
+   "status": "Sold",
+   "group": "departed"
   },
   "6133 141st Ct NE": {
    "cdom": 8,
@@ -1463,8 +1463,8 @@
   "2225 169th Ave NE": {
    "cdom": 4,
    "asOf": "2026-12-01",
-   "status": "First Look",
-   "group": "Bellevue 98008"
+   "status": "Delisted",
+   "group": "departed"
   },
   "113 174th Pl NE": {
    "cdom": 18,
@@ -1513,6 +1513,12 @@
    "asOf": "2026-12-01",
    "status": "Active",
    "group": "Bellevue 98008"
+  },
+  "6632 147th Ct NE": {
+   "cdom": 2,
+   "asOf": "2026-12-05",
+   "status": "Active",
+   "group": "Redmond 98052"
   }
  }
 }

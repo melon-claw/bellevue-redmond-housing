@@ -1,6 +1,60 @@
 {
  "entries": [
   {
+   "date": "2026-12-05",
+   "changes": [
+    "<span class=\"cl-new\">New</span> 1 listing: 6632 147th Ct NE ($1,390,000).",
+    "A Redmond 98052 sweep home: 5BD/3BA, 1,910 sqft, listed Dec 3 and at 2 cumulative days. realtor.com&rsquo;s history shows this as the first asking price of the campaign (its previous event is a January 2021 sale). LWSD publishes no boundary file, so its elementary catchment stays unverified.",
+    "<span class=\"cl-drop\">Price drop</span> 3 cuts worth $226,950: 13233 SE 51st Pl $1,425,000 -&gt; $1,399,000 (&minus;$26,000); 4200 W Lake Sammamish Pkwy SE $1,899,000 -&gt; $1,799,000 (&minus;$100,000); 940 178th Pl NE $1,599,950 -&gt; $1,499,000 (&minus;$100,950).",
+    "13233 SE 51st Pl is a Somerset target home and this is its second cut (the first was Nov 21); it now reads 79 cumulative days. The other two are Bellevue 98008 sweep homes, and both now carry new MLS numbers on Redfin, so they re-entered the market at the lower price; cumulative days carries across the relist (4200 W Lake Sammamish Pkwy SE 163 days, with an earlier cut Sep 26; 940 178th Pl NE 57 days, its first cut, which takes it under $1.5M). Cut flags sit on 38 of 64 actives, against 39 of 67 at the last refresh.",
+    "<span class=\"cl-off\">Pending</span> 2 went under contract: 11030 SE 60th Ln ($1,790,000), 10717 166th Ct NE ($1,295,000).",
+    "11030 SE 60th Ln is a Newport Heights target home, now Pending Inspection at 58 cumulative days after a $60,000 cut on Nov 4. 10717 166th Ct NE is a Redmond 98052 sweep home, Pending at 76 days after a $54,000 cut on Nov 8. realtor.com still reports both for sale, which is the usual lag.",
+    "<span class=\"cl-off\">Sold</span> 1 closed: 3516 120th Ave SE ($1,595,000).",
+    "A Newport Heights target home (6BD/4BA, 3,320 sqft) that read 13 cumulative days at the last refresh. Its Redfin page now reports Sold and has lost its MLS number, and realtor.com reports it recently sold and off market, so it reads as a closing. Flagged for review: it never appeared on a pending page, so a withdrawal with the page reverting to an older sale cannot be fully ruled out.",
+    "<span class=\"cl-off\">Delisted</span> 1 left the market: 2225 169th Ave NE ($1,325,000).",
+    "A Bellevue 98008 sweep home that was a Redfin First Look (pre-market) listing at 4 cumulative days. It is not on the pending page and its Redfin page shows no MLS number or status, so it reads as pulled before broadcast; realtor.com reports it off market.",
+    "Address corrections: Redfin now shows 17615 NE 130th Ct W without the trailing &ldquo;W&rdquo;, 17020 NE 129th Cir as &ldquo;129th Ct&rdquo;, and 16717 SE 19th St without &ldquo;SE&rdquo; again. Each is the same home (same beds, baths, sqft and price), and all three keep their addresses.",
+    "Reference homes: A and B stay off the active list (pending since August) and reference home C stays sold at $1,435,000. No change.",
+    "The 30-yr fixed is unchanged at 7.21% (Freddie Mac PMMS, Dec 3). ZIP typical values (Zillow ZHVI, through Oct 31) and the $4,819 rent comp carry forward from the Dec 1 monthly refresh.",
+    "Data note: realtor.com resolved all 68 addresses checked this time (64 active plus the 4 departures). The new listing&rsquo;s price history was read. Cumulative days was re-read for 8 homes (the new listing, the 3 cut homes and the 4 departures); the rest carry their Dec 1 readings.",
+    "This entry covers 4 days since the last refresh on 2026-12-01. Tracking 64 active listings across four school catchments + two ZIP sweeps."
+   ],
+   "read": {
+    "lean": "rent",
+    "headline": "Four departures against one new listing leave 64 homes, the Newport Heights catchment drops from four homes to two as one goes under contract and one closes, three asking prices fall by $226,950, and the default rent lean holds at about $221K over seven years.",
+    "points": [
+     "<strong>Inventory fell by three.</strong> The tracker holds 64 active homes, down from 67 four days ago: 1 new listing against 4 departures (2 contracts, 1 closing and 1 withdrawal). Target catchments fall to 9 from 11 (Audubon 2, Somerset 3, Woodridge 2, Newport Heights 2), with both losses in Newport Heights. 26 of 64 are under $1.5M, against 26 of 67 last time. The two ZIP sweeps hold the rest (Redmond 98052 37, Bellevue 98008 18).",
+     "<strong>Momentum came from cuts and contracts.</strong> Three asking prices fell since the last refresh, worth $226,950 together: 13233 SE 51st Pl (Somerset) by $26,000, its second cut, and two Bellevue 98008 sweep homes that re-entered the market with new MLS numbers, 4200 W Lake Sammamish Pkwy SE by $100,000 and 940 178th Pl NE by $100,950. Two homes went under contract, and both had cut their price first. 38 of 64 actives carry a cut flag, against 39 of 67.",
+     "<strong>What pending actually says.</strong> Pending is a stock that drains on a 30&ndash;45 day escrow clock, not a weekly flow, so two contracts in four days says little on its own. Across all 97 recorded pendings, the median home went under contract at 35 cumulative days (quartiles about 15/35/76), and 41 of 97 (42%) did so inside a month. That median is biased low, because homes still sitting have not yet added their larger numbers: 21 actives have passed 90 days, against 19 pendings that reached contract after 90, and closed homes lose their count, so the true time to contract runs longer. 42 of the 97 pendings followed a logged cut, including both of this refresh&rsquo;s. Contracts logged Nov 18 through Nov 28 are 7&ndash;17 days into escrow, and even 14&ndash;27 days would be a normal closing timeline, not evidence of deals at risk.",
+     "<strong>Time on market.</strong> Cumulative days was re-read only for the 8 homes that changed; the rest carry their Dec 1 readings, which the page ages forward. On the stored readings the median active listing is at 75 days, 21 of 64 are past 90, and the longest-sitting is still 7337 151st Ave NE at 266 days.",
+     "<strong>Financing held.</strong> The 30-yr fixed is unchanged at 7.21% (Freddie Mac PMMS, Dec 3). At $1.5M with 20% down that is about $8,154 a month in principal and interest, or $10,616 with tax and insurance. The average 4BD rent comp stays at $4,819 a month (as of 2026-12, 74 comps).",
+     "<strong>Entry price in a strong catchment.</strong> The cheapest target-catchment home is still 17921 NE 27th St (Audubon) at $1,348,500, at 98 cumulative days on its Dec 1 reading. Next is 13233 SE 51st Pl (Somerset), now $1,399,000 after this refresh&rsquo;s cut, at 79 days. Those two remain the only target homes under $1.5M; the next is 12603 SE 26th Pl (Woodridge) at $1,550,000. Across the whole tracker the floor is $950,000, shared by three ZIP-sweep homes outside the target catchments: 8109 Avondale Way NE, 16042 SE 10th St and 315 164th Ave NE.",
+     "<strong>Implication.</strong> On the page&rsquo;s calculator at $1.5M, 20% down, 7.21%, a $4,825 rent (the slider&rsquo;s nearest step to the $4,819 comp) and 3%/yr appreciation, renting comes out about $220,870 cheaper over seven years, with breakeven around year 16. That breakeven is highly sensitive to the appreciation assumption: at 1%/yr it moves to about year 29, and at 0% renting stays cheaper for 30 years. Both ZIP typical values (Zillow ZHVI, both through Oct 31) are negative year over year, Redmond 98052 &minus;5.2% and Bellevue 98008 &minus;6.0%, inside an Eastside band of &minus;3.3% to &minus;6.7%, so the default 3% is an assumption, not an observation."
+    ]
+   },
+   "metrics": {
+    "active": 64,
+    "strong": 9,
+    "under15": 26,
+    "rate": 7.21,
+    "zhviRedmond": 1236244,
+    "zhviBellevue": 1279261,
+    "rent": 4819,
+    "cutsTotal": 38,
+    "new": 1,
+    "pending": 2,
+    "delisted": 1,
+    "cdomMedian": 75,
+    "cdomOver90": 21,
+    "cdomMax": 266,
+    "cdomAtContractMedian": 35,
+    "pendingStock": 97,
+    "reached90Active": 21,
+    "reached90Pending": 19,
+    "pendingCutFirst": 42
+   }
+  },
+  {
    "date": "2026-12-01",
    "changes": [
     "<span class=\"cl-new\">New</span> 1 listing returned: 1012 179th Pl NE ($1,220,000).",
