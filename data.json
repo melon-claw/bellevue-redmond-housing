@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -669,6 +669,26 @@
    "cutDate": "2026-11-08"
   },
   {
+   "addr": "17211 NE 117th Way",
+   "city": "Redmond",
+   "zip": "98052",
+   "price": 1686000,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2940,
+   "sd": "LWSD",
+   "school": "Redmond 98052",
+   "note": "New to the tracker at 32 cumulative days; 5 bd / 3 ba, 2,940 sqft",
+   "redfin": "https://www.redfin.com/WA/Redmond/17211-NE-117th-Way-98052/home/2066192",
+   "mpr": "1393896248",
+   "lat": 47.704815,
+   "lon": -122.109433,
+   "cdom": 91,
+   "cdomDate": "2026-12-08",
+   "cut": 89000,
+   "cutDate": "2026-12-08"
+  },
+  {
    "addr": "14805 Old Redmond Rd",
    "city": "Redmond",
    "zip": "98052",
@@ -787,26 +807,6 @@
    "cdomDate": "2026-12-01",
    "cut": 35000,
    "cutDate": "2026-10-11"
-  },
-  {
-   "addr": "17211 NE 117th Way",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1775000,
-   "beds": 5,
-   "baths": 3,
-   "sqft": 2940,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "note": "New to the tracker at 32 cumulative days; 5 bd / 3 ba, 2,940 sqft",
-   "redfin": "https://www.redfin.com/WA/Redmond/17211-NE-117th-Way-98052/home/2066192",
-   "mpr": "1393896248",
-   "lat": 47.704815,
-   "lon": -122.109433,
-   "cdom": 84,
-   "cdomDate": "2026-12-01",
-   "cut": 24000,
-   "cutDate": "2026-11-04"
   },
   {
    "addr": "17020 NE 129th Cir",
@@ -979,27 +979,6 @@
    "mpr": "1448678590",
    "cut": 100099,
    "cutDate": "2026-11-04"
-  },
-  {
-   "addr": "2311 185th Pl NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1985000,
-   "beds": 5,
-   "baths": 3.5,
-   "sqft": 3950,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/2311-185th-Pl-NE-98052/home/502387",
-   "mpr": "9271777744",
-   "lat": 47.63014,
-   "lon": -122.0934,
-   "elem": "Bennett",
-   "elemSrc": "bsd-2024-25",
-   "elemFlag": "district-mismatch",
-   "note": "New listing",
-   "cdom": 202,
-   "cdomDate": "2026-12-01"
   },
   {
    "addr": "11321 165th Ct NE",

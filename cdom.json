@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "note": "Cumulative Days On Market as read from the Redfin MLS detail block. CDOM survives relists, unlike days-on-site counters. It is only published while a home is Active or Pending; once it closes, Redfin reverts the MLS block to the prior sold record and the field is gone, so departed homes show null.",
  "homes": {
   "3028 173rd Ct NE": {
@@ -813,8 +813,8 @@
    "group": "Redmond 98052"
   },
   "17211 NE 117th Way": {
-   "cdom": 84,
-   "asOf": "2026-12-01",
+   "cdom": 91,
+   "asOf": "2026-12-08",
    "status": "Active",
    "group": "Redmond 98052"
   },
@@ -1019,8 +1019,8 @@
   "2311 185th Pl NE": {
    "cdom": 202,
    "asOf": "2026-12-01",
-   "status": "Active",
-   "group": "Redmond 98052"
+   "status": "Delisted",
+   "group": "departed"
   },
   "17033 NE 108th Way": {
    "cdom": 79,
