@@ -1,6 +1,56 @@
 {
  "entries": [
   {
+   "date": "2026-12-12",
+   "changes": [
+    "<span class=\"cl-drop\">Price drop</span> 5 cuts worth $409,275: 2925 W Lake Sammamish Pkwy NE $1,595,000 -&gt; $1,499,000 (&minus;$96,000); 12603 SE 26th Pl $1,550,000 -&gt; $1,485,000 (&minus;$65,000); 17025 NE 113th Ct $1,899,900 -&gt; $1,795,000 (&minus;$104,900); 17019 NE 118th Way $1,700,000 -&gt; $1,625,000 (&minus;$75,000); 9210 166th Pl NE $1,218,375 -&gt; $1,150,000 (&minus;$68,375).",
+    "Two of the five are in target catchments: the Audubon home (4BD/3BA, 2,690 sqft, 60 cumulative days, its first logged cut) and the Woodridge home (4BD/3BA, 2,510 sqft, 52 days, its second). The other three are Redmond 98052 sweep homes, each on at least its second cut, at 71, 103 and 135 cumulative days. Cut flags sit on 38 of 59 actives, against 38 of 63 at the last refresh.",
+    "<span class=\"cl-off\">Pending</span> 1 went under contract: 16613 NE 18th St ($1,195,000).",
+    "A Bellevue 98008 sweep home (4BD/3BA, 1,950 sqft) in the Sherwood Forest attendance area. It is on Redfin&rsquo;s pending page as Pending Inspection at 63 cumulative days, after a $55,000 cut on Nov 18.",
+    "<span class=\"cl-off\">Delisted</span> 3 left the market: 1865 128th Ave SE ($1,699,000), 16714 NE 107th St ($1,250,000), 2657 W Lake Sammamish Pkwy SE ($1,895,000).",
+    "All three were Redfin First Look pre-broadcast listings added Nov 21 (Woodridge, Redmond 98052 and Bellevue 98008 respectively). None is on a pending page, their Redfin pages have lost any MLS number, and the last sale each page shows is old (June 2026, Oct 2017 and May 2003, all before the listing), so they read as withdrawals rather than closings.",
+    "No new listings since the last refresh. Target catchments now hold 8: Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2. Redfin still shows 17615 NE 130th Ct W, 17020 NE 129th Cir and 16717 SE 19th St with their variant spellings, and each keeps its address. One 98077 home on the 98052 sweep page (19023 NE 132nd St) was dropped as out of scope.",
+    "Reference homes: A and B stay off the active list (pending since August) and reference home C stays sold at $1,435,000. No change.",
+    "The 30-yr fixed rose to 7.23% from 7.21% (Freddie Mac PMMS, Dec 10). ZIP typical values (Zillow ZHVI, through Oct 31) and the $4,819 rent comp carry forward from the Dec 1 monthly refresh.",
+    "Data note: the realtor.com lookup did not run because the browser needed a per-site approval that went unanswered, so all 59 realtor ids and coordinates carry forward from the last refresh, and the realtor.com status cross-check was replaced by the Redfin pending page and each departure&rsquo;s last-sale date. With no new listings, there were no price histories to read. Cumulative days was re-read for 9 homes (the 5 cut homes and the 4 departures); the three withdrawals no longer publish it and keep their earlier readings.",
+    "This entry covers 4 days since the last refresh on 2026-12-08. Tracking 59 active listings across four school catchments + two ZIP sweeps."
+   ],
+   "read": {
+    "lean": "rent",
+    "headline": "Five price cuts, two of them in target catchments, put four strong-school homes under $1.5M; three First Look listings withdrew and one Bellevue home went pending, leaving 59, and the default rent lean holds at about $223K over seven years.",
+    "points": [
+     "<strong>Inventory fell by four.</strong> The tracker holds 59 active homes, down from 63 four days ago: no new listings against one contract and three withdrawals. Target catchments hold 8 (Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2), down one after the Woodridge First Look listing withdrew. 26 of 59 are under $1.5M, against 26 of 63 last time. The two ZIP sweeps hold the rest (Redmond 98052 35, Bellevue 98008 16).",
+     "<strong>Momentum came from price cuts.</strong> Five asking prices fell by a combined $409,275, the largest 17025 NE 113th Ct by $104,900 to $1,795,000. Two cuts landed in target catchments: 2925 W Lake Sammamish Pkwy NE (Audubon) by $96,000 to $1,499,000 and 12603 SE 26th Pl (Woodridge) by $65,000 to $1,485,000. One home went under contract, 16613 NE 18th St at $1,195,000, and three First Look listings left without one. 38 of 59 actives carry a cut flag, against 38 of 63.",
+     "<strong>What pending actually says.</strong> Pending is a stock that drains on a 30&ndash;45 day escrow clock, not a weekly flow, so one new contract in four days says little on its own. Across all 98 recorded pendings, the median home went under contract at about 35 cumulative days (quartiles roughly 15, 35 and 76), and 41 of 98 (42%) did so inside a month. That median is biased low, because homes still sitting have not yet added their larger numbers: 21 actives have passed 90 days, against 19 pendings that reached contract after 90, and closed homes lose their count, so the true time to contract runs longer. 43 of the 98 pendings followed a logged cut, including this refresh&rsquo;s, which went pending at 63 days after a $55,000 cut. Contracts logged Nov 21 through Dec 5 are 7&ndash;21 days into escrow, and even 14&ndash;27 days would be a normal closing timeline, not evidence of deals at risk.",
+     "<strong>Time on market.</strong> Cumulative days was re-read for the 9 homes that changed; the rest carry their earlier readings, which the page ages forward. On the stored readings the median active listing is at 79 days and 21 of 59 are past 90. No home crossed 90 since the last refresh. The longest-sitting is still 7337 151st Ave NE at 266 days.",
+     "<strong>Financing edged up.</strong> The 30-yr fixed rose to 7.23% from 7.21% (Freddie Mac PMMS, Dec 10). At $1.5M with 20% down that is about $8,170 a month in principal and interest, or $10,632 with tax and insurance. The average 4BD rent comp stays at $4,819 a month (as of 2026-12).",
+     "<strong>Entry price in a strong catchment.</strong> The cheapest target-catchment home is still 17921 NE 27th St (Audubon) at $1,348,500, at 98 cumulative days on its Dec 1 reading, followed by 13233 SE 51st Pl (Somerset) at $1,399,000. This refresh&rsquo;s cuts add two more under $1.5M: 12603 SE 26th Pl (Woodridge) at $1,485,000 and 2925 W Lake Sammamish Pkwy NE (Audubon) at $1,499,000, so four target homes now sit under $1.5M, against two last time. Across the whole tracker the floor is $950,000, shared by three ZIP-sweep homes outside the target catchments: 8109 Avondale Way NE, 16042 SE 10th St and 315 164th Ave NE.",
+     "<strong>Implication.</strong> On the page&rsquo;s calculator at $1.5M, 20% down, 7.23%, a $4,825 rent (the slider&rsquo;s nearest step to the $4,819 comp) and 3%/yr appreciation, renting comes out about $222,567 cheaper over seven years, with breakeven around year 16. That breakeven is highly sensitive to the appreciation assumption: at 1%/yr it moves to about year 29, and at 0% renting stays cheaper for 30 years. Both ZIP typical values (Zillow ZHVI, both through Oct 31) are negative year over year, Redmond 98052 &minus;5.2% and Bellevue 98008 &minus;6.0%, so the default 3% is an assumption, not an observation."
+    ]
+   },
+   "metrics": {
+    "active": 59,
+    "strong": 8,
+    "under15": 26,
+    "rate": 7.23,
+    "zhviRedmond": 1236244,
+    "zhviBellevue": 1279261,
+    "rent": 4819,
+    "cutsTotal": 38,
+    "new": 0,
+    "pending": 1,
+    "delisted": 3,
+    "cdomMedian": 79,
+    "cdomOver90": 21,
+    "cdomMax": 266,
+    "cdomAtContractMedian": 35,
+    "pendingStock": 98,
+    "reached90Active": 21,
+    "reached90Pending": 19,
+    "pendingCutFirst": 43
+   }
+  },
+  {
    "date": "2026-12-08",
    "changes": [
     "<span class=\"cl-drop\">Price drop</span> 1 cut worth $89,000: 17211 NE 117th Way $1,775,000 -&gt; $1,686,000 (&minus;$89,000).",
