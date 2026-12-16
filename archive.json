@@ -1,6 +1,55 @@
 {
  "entries": [
   {
+   "date": "2026-12-15",
+   "changes": [
+    "<span class=\"cl-new\">New</span> 1 back on the active list: 16613 NE 18th St ($1,095,000).",
+    "The Bellevue 98008 sweep home (4BD/3BA, 1,950 sqft, Sherwood Forest attendance area) that went under contract at the last refresh is Active again, so that contract fell through. It returns at $1,095,000, $100,000 below the $1,195,000 it went pending at, with 64 cumulative days. Because the price moved while it was off the active list, it carries no cut flag.",
+    "<span class=\"cl-off\">Delisted</span> 2 left the market: 1012 179th Pl NE ($1,220,000), 13420 NE 111th Ct ($1,375,000).",
+    "Neither is on a pending page, both Redfin pages have lost their MLS number, and the last sale each page shows long predates the listing (May 2007 and Jan 2020), so they read as withdrawals rather than closings. 1012 179th Pl NE (Bellevue 98008, Bennett attendance area) had itself come back from a failed Nov 21 contract; 13420 NE 111th Ct (Redmond 98052) was at 33 days on its Dec 1 reading. realtor.com still reports both as for sale, so this classification is flagged for review.",
+    "No price changes since the last refresh. Target catchments hold 8, unchanged: Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2. Redfin still shows 17615 NE 130th Ct W, 17020 NE 129th Cir and 16717 SE 19th St with variant spellings, and each keeps its address. One 98077 home on the 98052 sweep page (19023 NE 132nd St) was dropped as out of scope.",
+    "Flag for review: 11727 165th Pl NE ($1,888,000) is still on the Redfin 98052 sweep as Coming Soon, but its Redfin page has no MLS number or cumulative-days block and realtor.com reports it off market. It stays in the snapshot with its Nov 4 reading.",
+    "Reference homes: A and B stay off the active list (pending since August) and reference home C stays sold at $1,435,000. Its Zillow page was not re-read this run because the browser approval went unanswered; no change is recorded.",
+    "The 30-yr fixed is unchanged at 7.23% (Freddie Mac PMMS, Dec 10; the next print is Thursday). ZIP typical values (Zillow ZHVI, through Oct 31) and the $4,819 rent comp carry forward from the Dec 1 monthly refresh.",
+    "Data note: realtor.com ids and coordinates resolved for 60 of 60 addresses (58 active plus the 2 departures). The one new price history (16613 NE 18th St) could not be read because realtor.com served its detail page with HTTP 429, so it shows no list-price badge. Cumulative days was re-read for 4 homes (the returning home and the 3 status changes); only the returning home still publishes it, and the others keep their earlier readings.",
+    "This entry covers 3 days since the last refresh on 2026-12-12. Tracking 58 active listings across four school catchments + two ZIP sweeps."
+   ],
+   "read": {
+    "lean": "rent",
+    "headline": "A quiet three days: no price changes, two withdrawals and a failed contract returning $100,000 lower leave 58 active homes, and the default rent lean holds at about $223K over seven years.",
+    "points": [
+     "<strong>Inventory fell by one.</strong> The tracker holds 58 active homes, down from 59: two withdrawals against one home back from a failed contract, and no fresh listings. Target catchments still hold 8 (Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2). 25 of 58 are under $1.5M, against 26 of 59 last time. The two ZIP sweeps hold the rest (Redmond 98052 34, Bellevue 98008 16).",
+     "<strong>Momentum was flat.</strong> No asking price moved since the last refresh, and nothing new went under contract. The only price signal came from 16613 NE 18th St, whose contract fell through and which returned at $1,095,000, $100,000 below the price it went pending at. 1012 179th Pl NE and 13420 NE 111th Ct were withdrawn rather than sold. 38 of 58 actives carry a cut flag, against 38 of 59.",
+     "<strong>What pending actually says.</strong> Pending is a stock that drains on a 30&ndash;45 day escrow clock, not a weekly flow, so a three-day stretch with no new contracts says little on its own, and a contract falling through is a reminder that not every pending becomes a sale. Across the 97 recorded pendings, the median home went under contract at about 35 cumulative days (quartiles roughly 15, 35 and 76), and 41 of 97 (42%) did so within a month. That median is biased low, because homes still sitting have not yet added their larger numbers: 21 actives have passed 90 days, against 19 pendings that reached contract after 90, and closed homes lose their count, so the true time to contract runs longer. 42 of the 97 pendings followed a logged cut. Contracts logged Nov 18 through Dec 5 are 10&ndash;27 days into escrow, which is a normal closing timeline, not evidence of deals at risk.",
+     "<strong>Time on market.</strong> On the stored readings the median active listing is at 79 cumulative days and 21 of 58 are past 90. The page ages each reading forward to today, and on that basis 29 of 58 are past 90. The longest-sitting is still 7337 151st Ave NE at 266 days on its stored reading.",
+     "<strong>Financing is unchanged.</strong> The 30-yr fixed is still 7.23% (Freddie Mac PMMS, Dec 10). At $1.5M with 20% down that is about $8,170 a month in principal and interest, or $10,632 with tax and insurance. The average 4BD rent comp stays at $4,819 a month (as of 2026-12).",
+     "<strong>Entry price in a strong catchment.</strong> Four target-catchment homes sit under $1.5M, unchanged: 17921 NE 27th St (Audubon) at $1,348,500, 13233 SE 51st Pl (Somerset) at $1,399,000, 12603 SE 26th Pl (Woodridge) at $1,485,000 and 2925 W Lake Sammamish Pkwy NE (Audubon) at $1,499,000. Across the whole tracker the floor is $950,000, shared by three ZIP-sweep homes outside the target catchments, and the returning 16613 NE 18th St at $1,095,000 is now the cheapest home above that floor.",
+     "<strong>Implication.</strong> On the page&rsquo;s calculator at $1.5M, 20% down, 7.23%, a $4,825 rent (the slider&rsquo;s nearest step to the $4,819 comp) and 3%/yr appreciation, renting comes out about $222,567 cheaper over seven years, with breakeven around year 16. That breakeven is highly sensitive to the appreciation assumption: at 1%/yr it moves to about year 29, and at 0% renting stays cheaper for 30 years. Both ZIP typical values (Zillow ZHVI, both through Oct 31) are negative year over year, Redmond 98052 &minus;5.2% and Bellevue 98008 &minus;6.0%, so the default 3% is an assumption, not an observation."
+    ]
+   },
+   "metrics": {
+    "active": 58,
+    "strong": 8,
+    "under15": 25,
+    "rate": 7.23,
+    "zhviRedmond": 1236244,
+    "zhviBellevue": 1279261,
+    "rent": 4819,
+    "cutsTotal": 38,
+    "new": 1,
+    "pending": 0,
+    "delisted": 2,
+    "cdomMedian": 79,
+    "cdomOver90": 21,
+    "cdomMax": 266,
+    "cdomAtContractMedian": 35,
+    "pendingStock": 97,
+    "reached90Active": 21,
+    "reached90Pending": 19,
+    "pendingCutFirst": 42
+   }
+  },
+  {
    "date": "2026-12-12",
    "changes": [
     "<span class=\"cl-drop\">Price drop</span> 5 cuts worth $409,275: 2925 W Lake Sammamish Pkwy NE $1,595,000 -&gt; $1,499,000 (&minus;$96,000); 12603 SE 26th Pl $1,550,000 -&gt; $1,485,000 (&minus;$65,000); 17025 NE 113th Ct $1,899,900 -&gt; $1,795,000 (&minus;$104,900); 17019 NE 118th Way $1,700,000 -&gt; $1,625,000 (&minus;$75,000); 9210 166th Pl NE $1,218,375 -&gt; $1,150,000 (&minus;$68,375).",

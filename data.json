@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -456,24 +456,6 @@
    "cdomDate": "2026-12-01",
    "cut": 51000,
    "cutDate": "2026-11-18"
-  },
-  {
-   "addr": "13420 NE 111th Ct",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1375000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2472,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/13420-NE-111th-Ct-98052/home/11903237",
-   "note": "New listing",
-   "mpr": "2723270029",
-   "lat": 47.700102,
-   "lon": -122.160883,
-   "cdom": 33,
-   "cdomDate": "2026-12-01"
   },
   {
    "addr": "17615 NE 130th Ct W",
@@ -1043,6 +1025,26 @@
    "mpr": "2680710612"
   },
   {
+   "addr": "16613 NE 18th St",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 1095000,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1950,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "note": "Back on market after a pending contract; 4 bd / 3 ba, 1,950 sqft",
+   "cdom": 64,
+   "cdomDate": "2026-12-15",
+   "redfin": "https://www.redfin.com/WA/Bellevue/16613-NE-18th-St-98008/home/431949",
+   "mpr": "1575520150",
+   "lat": 47.626067,
+   "lon": -122.118436,
+   "elem": "Sherwood Forest",
+   "elemSrc": "bsd-2024-25"
+  },
+  {
    "addr": "2647 168th Ave NE",
    "city": "Bellevue",
    "zip": "98008",
@@ -1077,32 +1079,12 @@
    "cdom": 41,
    "cdomDate": "2026-12-01",
    "lat": 47.603294,
-   "lon": -122.1241,
+   "lon": -122.124099,
    "elem": "Phantom Lake",
    "elemSrc": "bsd-2024-25",
    "mpr": "2508392893",
    "cut": 52000,
    "cutDate": "2026-11-18"
-  },
-  {
-   "addr": "1012 179th Pl NE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1220000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1820,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/1012-179th-Pl-NE-98008/home/505267",
-   "mpr": "1547486715",
-   "lat": 47.619363,
-   "lon": -122.100666,
-   "note": "Back on market after a pending (Nov 21) fell through; listed Sep 10 at $1,220,000, no cut since",
-   "cdom": 73,
-   "cdomDate": "2026-12-01",
-   "elem": "Bennett",
-   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "2406 166th Ave NE",
