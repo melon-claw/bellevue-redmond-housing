@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -19,11 +19,11 @@
   },
   {
    "lbl": "30-yr fixed rate",
-   "val": "7.23%",
-   "delta": "Freddie Mac Dec 10, 2026",
-   "dir": "up",
+   "val": "7.15%",
+   "delta": "Freddie Mac Dec 17, 2026",
+   "dir": "down",
    "src": "Freddie Mac PMMS",
-   "asof": "2026-12-10"
+   "asof": "2026-12-17"
   },
   {
    "lbl": "Avg 4BD rent",
@@ -715,26 +715,6 @@
    "cutDate": "2026-11-18"
   },
   {
-   "addr": "18947 NE 68th St",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1748000,
-   "beds": 4,
-   "baths": 3.5,
-   "sqft": 2850,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/18947-NE-68th-St-98052/home/443395",
-   "mpr": "2114875027",
-   "lat": 47.665761,
-   "lon": -122.085215,
-   "note": "Redmond 98052 sweep · east Redmond near Bear Creek",
-   "cdom": 88,
-   "cdomDate": "2026-12-01",
-   "cut": 47000,
-   "cutDate": "2026-11-18"
-  },
-  {
    "addr": "10332 186th Ct NE",
    "city": "Redmond",
    "zip": "98052",
@@ -1043,26 +1023,6 @@
    "lon": -122.118436,
    "elem": "Sherwood Forest",
    "elemSrc": "bsd-2024-25"
-  },
-  {
-   "addr": "2647 168th Ave NE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1098000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 1860,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/2647-168th-Ave-NE-98008/home/432754",
-   "lat": 47.63441,
-   "lon": -122.117421,
-   "note": "New listing; Redfin First Look, 4 bd / 2.5 ba, 1,860 sqft",
-   "cdom": 5,
-   "cdomDate": "2026-12-01",
-   "elem": "Ardmore",
-   "elemSrc": "bsd-2024-25",
-   "mpr": "1967282666"
   },
   {
    "addr": "16237 SE 7th St",
