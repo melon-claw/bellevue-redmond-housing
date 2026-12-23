@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -496,26 +496,6 @@
    "cdomDate": "2026-12-05"
   },
   {
-   "addr": "7430 143rd Ave NE",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1398000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2200,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/7430-143rd-Ave-NE-98052/home/517285",
-   "mpr": "1431736588",
-   "lat": 47.671656,
-   "lon": -122.14838,
-   "note": "",
-   "cdom": 75,
-   "cdomDate": "2026-12-01",
-   "cut": 31800,
-   "cutDate": "2026-10-04"
-  },
-  {
    "addr": "8290 NE 165 Ave",
    "city": "Redmond",
    "zip": "98052",
@@ -633,26 +613,6 @@
    "cdomDate": "2026-12-01",
    "cut": 90000,
    "cutDate": "2026-11-08"
-  },
-  {
-   "addr": "17211 NE 117th Way",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1686000,
-   "beds": 5,
-   "baths": 3,
-   "sqft": 2940,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "note": "New to the tracker at 32 cumulative days; 5 bd / 3 ba, 2,940 sqft",
-   "redfin": "https://www.redfin.com/WA/Redmond/17211-NE-117th-Way-98052/home/2066192",
-   "mpr": "1393896248",
-   "lat": 47.704815,
-   "lon": -122.109433,
-   "cdom": 91,
-   "cdomDate": "2026-12-08",
-   "cut": 89000,
-   "cutDate": "2026-12-08"
   },
   {
    "addr": "14805 Old Redmond Rd",
@@ -1131,28 +1091,6 @@
    "cdomDate": "2026-12-01"
   },
   {
-   "addr": "16717 SE 19th St",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1485000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2890,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/16717-SE-19th-St-98008/home/429212",
-   "lat": 47.593269,
-   "lon": -122.116105,
-   "note": "New listing Oct 20; renovated 1988 rambler across from Weowna Park; Opendoor-owned (bought Sep 2026 for $1,645,496)",
-   "cdom": 42,
-   "cdomDate": "2026-12-01",
-   "elem": "Spiritridge",
-   "elemSrc": "bsd-2024-25",
-   "mpr": "1392038912",
-   "cut": 15000,
-   "cutDate": "2026-11-21"
-  },
-  {
    "addr": "940 178th Pl NE",
    "city": "Bellevue",
    "zip": "98008",
@@ -1237,6 +1175,25 @@
    "cutDate": "2026-09-08",
    "cdom": 117,
    "cdomDate": "2026-12-01"
+  },
+  {
+   "addr": "4051 171st Ave SE",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 1750000,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 3110,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "redfin": "https://www.redfin.com/WA/Bellevue/4051-171st-Ave-SE-98008/home/429169",
+   "lat": 47.572921,
+   "lon": -122.112441,
+   "note": "Coming Soon listing; renovated split-level above the west shore of Lake Sammamish, lake and Cascade views",
+   "cdom": 0,
+   "cdomDate": "2026-12-22",
+   "elem": "Spiritridge",
+   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "4200 W Lake Sammamish Pkwy SE",
