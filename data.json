@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-26",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -19,11 +19,11 @@
   },
   {
    "lbl": "30-yr fixed rate",
-   "val": "7.15%",
-   "delta": "Freddie Mac Dec 17, 2026",
-   "dir": "down",
+   "val": "7.21%",
+   "delta": "Freddie Mac Dec 24, 2026",
+   "dir": "up",
    "src": "Freddie Mac PMMS",
-   "asof": "2026-12-17"
+   "asof": "2026-12-24"
   },
   {
    "lbl": "Avg 4BD rent",
@@ -695,26 +695,6 @@
    "cutDate": "2026-10-11"
   },
   {
-   "addr": "17020 NE 129th Cir",
-   "city": "Redmond",
-   "zip": "98052",
-   "price": 1795000,
-   "beds": 4,
-   "baths": 3.5,
-   "sqft": 4620,
-   "sd": "LWSD",
-   "school": "Redmond 98052",
-   "redfin": "https://www.redfin.com/WA/Redmond/17020-NE-129th-Ct-98052/home/451643",
-   "lat": 47.71523,
-   "lon": -122.111074,
-   "note": "New listing; English Hill, landscaped lot just under an acre, 4,620 sqft",
-   "cdom": 55,
-   "cdomDate": "2026-12-01",
-   "mpr": "1486560567",
-   "cut": 95000,
-   "cutDate": "2026-11-21"
-  },
-  {
    "addr": "17025 NE 113th Ct",
    "city": "Redmond",
    "zip": "98052",
@@ -733,6 +713,26 @@
    "mpr": "1448678590",
    "cut": 104900,
    "cutDate": "2026-12-12"
+  },
+  {
+   "addr": "17020 NE 129th Cir",
+   "city": "Redmond",
+   "zip": "98052",
+   "price": 1795000,
+   "beds": 4,
+   "baths": 3.5,
+   "sqft": 4620,
+   "sd": "LWSD",
+   "school": "Redmond 98052",
+   "redfin": "https://www.redfin.com/WA/Redmond/17020-NE-129th-Ct-98052/home/451643",
+   "lat": 47.71523,
+   "lon": -122.111074,
+   "note": "New listing; English Hill, landscaped lot just under an acre, 4,620 sqft",
+   "cdom": 55,
+   "cdomDate": "2026-12-01",
+   "mpr": "1486560567",
+   "cut": 95000,
+   "cutDate": "2026-11-21"
   },
   {
    "addr": "15317 NE 108th Pl",
@@ -945,7 +945,7 @@
    "cdomDate": "2026-12-01"
   },
   {
-   "addr": "315 164th Ave NE",
+   "addr": "16382 NE 4th St",
    "city": "Bellevue",
    "zip": "98008",
    "price": 950000,
@@ -954,15 +954,15 @@
    "sqft": 1660,
    "sd": "BSD",
    "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/315-164th-Ave-NE-98008/home/501124",
-   "lat": 47.613134,
-   "lon": -122.121784,
-   "note": "New Nov 25; public records show a sale in Aug 2026 for $517,000",
-   "cdom": 6,
-   "cdomDate": "2026-12-01",
+   "redfin": "https://www.redfin.com/WA/Bellevue/16382-NE-4th-St-98008/home/207467269",
+   "lat": 47.61373,
+   "lon": -122.121698,
+   "note": "New Nov 25 (first tracked as 315 164th Ave NE); corner lot, partially renovated; public records show a sale in Aug 2026 for $517,000",
+   "cdom": 31,
+   "cdomDate": "2026-12-26",
+   "mpr": "2680710612",
    "elem": "Phantom Lake",
-   "elemSrc": "bsd-2024-25",
-   "mpr": "2680710612"
+   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "16613 NE 18th St",
@@ -1007,6 +1007,28 @@
    "cutDate": "2026-11-18"
   },
   {
+   "addr": "4038 169th Ave SE",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 1249999,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2500,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "note": "New listing; 4 bd / 3 ba, 2,500 sqft",
+   "redfin": "https://www.redfin.com/WA/Bellevue/4038-169th-Ave-SE-98008/home/428620",
+   "mpr": "2563894997",
+   "lat": 47.573336,
+   "lon": -122.114583,
+   "cdom": 79,
+   "cdomDate": "2026-12-26",
+   "elem": "Spiritridge",
+   "elemSrc": "bsd-2024-25",
+   "cut": 65001,
+   "cutDate": "2026-12-26"
+  },
+  {
    "addr": "2406 166th Ave NE",
    "city": "Bellevue",
    "zip": "98008",
@@ -1025,26 +1047,6 @@
    "elem": "Ardmore",
    "elemSrc": "bsd-2024-25",
    "mpr": "1419129510"
-  },
-  {
-   "addr": "4038 169th Ave SE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1315000,
-   "beds": 4,
-   "baths": 3,
-   "sqft": 2500,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "note": "New listing; 4 bd / 3 ba, 2,500 sqft",
-   "redfin": "https://www.redfin.com/WA/Bellevue/4038-169th-Ave-SE-98008/home/428620",
-   "mpr": "2563894997",
-   "lat": 47.573336,
-   "lon": -122.114583,
-   "cdom": 54,
-   "cdomDate": "2026-12-01",
-   "elem": "Spiritridge",
-   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "16436 SE 8th St",
@@ -1155,6 +1157,25 @@
    "elemSrc": "bsd-2024-25"
   },
   {
+   "addr": "4051 171st Ave SE",
+   "city": "Bellevue",
+   "zip": "98008",
+   "price": 1750000,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 3110,
+   "sd": "BSD",
+   "school": "Bellevue 98008",
+   "redfin": "https://www.redfin.com/WA/Bellevue/4051-171st-Ave-SE-98008/home/429169",
+   "lat": 47.572921,
+   "lon": -122.112441,
+   "note": "Coming Soon listing; renovated split-level above the west shore of Lake Sammamish, lake and Cascade views",
+   "cdom": 0,
+   "cdomDate": "2026-12-22",
+   "elem": "Spiritridge",
+   "elemSrc": "bsd-2024-25"
+  },
+  {
    "addr": "17102 NE 37th Pl",
    "city": "Bellevue",
    "zip": "98008",
@@ -1175,25 +1196,6 @@
    "cutDate": "2026-09-08",
    "cdom": 117,
    "cdomDate": "2026-12-01"
-  },
-  {
-   "addr": "4051 171st Ave SE",
-   "city": "Bellevue",
-   "zip": "98008",
-   "price": 1750000,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 3110,
-   "sd": "BSD",
-   "school": "Bellevue 98008",
-   "redfin": "https://www.redfin.com/WA/Bellevue/4051-171st-Ave-SE-98008/home/429169",
-   "lat": 47.572921,
-   "lon": -122.112441,
-   "note": "Coming Soon listing; renovated split-level above the west shore of Lake Sammamish, lake and Cascade views",
-   "cdom": 0,
-   "cdomDate": "2026-12-22",
-   "elem": "Spiritridge",
-   "elemSrc": "bsd-2024-25"
   },
   {
    "addr": "4200 W Lake Sammamish Pkwy SE",

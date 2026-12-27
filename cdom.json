@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-26",
  "note": "Cumulative Days On Market as read from the Redfin MLS detail block. CDOM survives relists, unlike days-on-site counters. It is only published while a home is Active or Pending; once it closes, Redfin reverts the MLS block to the prior sold record and the field is gone, so departed homes show null.",
  "homes": {
   "3028 173rd Ct NE": {
@@ -1299,8 +1299,8 @@
    "group": "departed"
   },
   "4038 169th Ave SE": {
-   "cdom": 54,
-   "asOf": "2026-12-01",
+   "cdom": 79,
+   "asOf": "2026-12-26",
    "status": "Active",
    "group": "Bellevue 98008"
   },
@@ -1511,8 +1511,8 @@
   "315 164th Ave NE": {
    "cdom": 6,
    "asOf": "2026-12-01",
-   "status": "Active",
-   "group": "Bellevue 98008"
+   "status": "Address corrected (now 16382 NE 4th St)",
+   "group": "departed"
   },
   "6632 147th Ct NE": {
    "cdom": 2,
@@ -1524,6 +1524,12 @@
    "cdom": 0,
    "asOf": "2026-12-22",
    "status": "Coming Soon",
+   "group": "Bellevue 98008"
+  },
+  "16382 NE 4th St": {
+   "cdom": 31,
+   "asOf": "2026-12-26",
+   "status": "Active",
    "group": "Bellevue 98008"
   }
  }

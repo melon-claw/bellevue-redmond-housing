@@ -1,6 +1,54 @@
 {
  "entries": [
   {
+   "date": "2026-12-26",
+   "changes": [
+    "<span class=\"cl-drop\">Price drop</span> 1 cut worth $65,001: 4038 169th Ave SE $1,315,000 -&gt; $1,249,999 (&minus;$65,001).",
+    "The Bellevue 98008 sweep home (4BD/3BA, 2,500 sqft, Spiritridge attendance area) took its first cut at 79 cumulative days. It is not in a target catchment.",
+    "Address correction: the Bellevue 98008 home tracked since Nov 25 as 315 164th Ave NE now appears on Redfin as 16382 NE 4th St, on a new Redfin page that carries its MLS number. Beds, baths, sqft and price are unchanged and its cumulative days run on (6 on Dec 1, 31 today), so it is renamed in place rather than counted as a new listing and a departure. It keeps the realtor.com id from the old address until the lookup can run again; flagged for review.",
+    "No new listings, no new contracts and no departures since the last refresh. Target catchments hold 8, unchanged: Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2. 17615 NE 130th Ct W and 17020 NE 129th Cir keep their addresses despite variant Redfin spellings. One 98077 home on the 98052 sweep page (19023 NE 132nd St) was dropped as out of scope.",
+    "Flag for review: 11727 165th Pl NE is still Coming Soon on the Redfin 98052 sweep at $1,888,000. Its page publishes no MLS block, so its cumulative days could not be re-read and it keeps its Nov 4 reading, now past the 45-day staleness mark.",
+    "Reference homes: A and B stay off the active list (pending since August). Reference home C was re-read on Zillow and is still sold at $1,435,000; no change.",
+    "The 30-yr fixed rose to 7.21% from 7.15% (Freddie Mac PMMS, Dec 24). ZIP typical values (Zillow ZHVI, through Oct 31) and the $4,819 rent comp carry forward from the Dec 1 monthly refresh.",
+    "Data note: the realtor.com lookup again could not run because the browser permission for realtor.com went unanswered, so every listing keeps its realtor.com id and coordinates from the last refresh (the renamed home takes its coordinates from its new Redfin page), and 4051 171st Ave SE still has no realtor.com id. With no new listings, no price histories were needed. Cumulative days was re-read for 4038 169th Ave SE (price change) and 16382 NE 4th St; the two Coming Soon homes publish none, and the other 50 carry their stored readings.",
+    "This entry covers 4 days since the last refresh on 2026-12-22. Tracking 54 active listings across four school catchments + two ZIP sweeps."
+   ],
+   "read": {
+    "lean": "rent",
+    "headline": "A quiet four days: no arrivals, contracts or withdrawals, one Bellevue sweep home cut $65,001 to $1,249,999, the 30-yr fixed ticked up to 7.21%, and the default case favors renting by about $221K over seven years.",
+    "points": [
+     "<strong>Inventory held at 54.</strong> Nothing arrived and nothing left since the last refresh. The one apparent change, 315 164th Ave NE reappearing as 16382 NE 4th St, is the same listing under a corrected address, not a new home. Target catchments still hold 8 (Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2), and the two ZIP sweeps hold the rest (Redmond 98052 31, Bellevue 98008 15). 22 of 54 are under $1.5M, unchanged.",
+     "<strong>Momentum came from one price cut.</strong> 4038 169th Ave SE, a Bellevue 98008 sweep home in the Spiritridge attendance area and outside the target catchments, came down $65,001 to $1,249,999 at 79 cumulative days. No other asking price moved. 35 of 54 actives now carry a cut flag, against 34 last time.",
+     "<strong>What pending actually says.</strong> No home went under contract in these four days, but pending is a stock that drains on a 30&ndash;45 day escrow clock, not a weekly flow, and a four-day window is too short to read as a stall. Across the 99 recorded pendings, the median home went under contract at about 35 cumulative days (quartiles roughly 15, 35 and 76), and 42 of 99 did so within a month. That median is biased low, because homes still sitting have not yet added their larger numbers: 20 actives have passed 90 days, against 20 pendings that reached contract after 90, and closed homes lose their count, so the true time to contract runs longer. 43 of the 99 pendings followed a logged cut. Contracts logged Nov 28 and Dec 5 are 21&ndash;28 days into escrow, which is a normal closing timeline, not evidence of deals at risk.",
+     "<strong>Time on market.</strong> On the stored readings the median active listing is at 79 cumulative days and 20 of 54 are past 90. The page ages each reading forward to today, and on that basis 31 of 54 are past 90. The longest-sitting is still 7337 151st Ave NE at 266 days on its stored reading.",
+     "<strong>Financing edged up.</strong> The 30-yr fixed rose to 7.21% from 7.15% (Freddie Mac PMMS, Dec 24). At $1.5M with 20% down that is about $8,154 a month in principal and interest, or $10,616 with tax and insurance. The average 4BD rent comp stays at $4,819 a month (as of 2026-12).",
+     "<strong>Entry price in a strong catchment.</strong> Four target-catchment homes sit under $1.5M, unchanged: 17921 NE 27th St (Audubon) at $1,348,500, 13233 SE 51st Pl (Somerset) at $1,399,000, 12603 SE 26th Pl (Woodridge) at $1,485,000 and 2925 W Lake Sammamish Pkwy NE (Audubon) at $1,499,000. Across the whole tracker the floor is $950,000, shared by three ZIP-sweep homes outside the target catchments (16042 SE 10th St, 16382 NE 4th St and 8109 Avondale Way NE), with 16613 NE 18th St next at $1,095,000.",
+     "<strong>Implication.</strong> On the page&rsquo;s calculator at $1.5M, 20% down, 7.21%, a $4,825 rent (the slider&rsquo;s nearest step to the $4,819 comp) and 3%/yr appreciation, renting comes out about $220,870 cheaper over seven years, with breakeven around year 16. That breakeven is highly sensitive to the appreciation assumption: at 1%/yr it moves to about year 29, and at 0% renting stays cheaper for 30 years. Both ZIP typical values (Zillow ZHVI, both through Oct 31) are negative year over year, Redmond 98052 &minus;5.2% and Bellevue 98008 &minus;6.0%, so the default 3% is an assumption, not an observation."
+    ]
+   },
+   "metrics": {
+    "active": 54,
+    "strong": 8,
+    "under15": 22,
+    "rate": 7.21,
+    "zhviRedmond": 1236244,
+    "zhviBellevue": 1279261,
+    "rent": 4819,
+    "cutsTotal": 35,
+    "new": 0,
+    "pending": 0,
+    "delisted": 0,
+    "cdomMedian": 79,
+    "cdomOver90": 20,
+    "cdomMax": 266,
+    "cdomAtContractMedian": 35,
+    "pendingStock": 99,
+    "reached90Active": 20,
+    "reached90Pending": 20,
+    "pendingCutFirst": 43
+   }
+  },
+  {
    "date": "2026-12-22",
    "changes": [
     "<span class=\"cl-new\">New</span> 1 new listing: 4051 171st Ave SE ($1,750,000).",
