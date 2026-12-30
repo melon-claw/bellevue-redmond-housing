@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "market": [
   {
    "lbl": "Redmond 98052 typical value",
@@ -638,7 +638,7 @@
    "addr": "18316 NE 111th St",
    "city": "Redmond",
    "zip": "98052",
-   "price": 1699500,
+   "price": 1614500,
    "beds": 4,
    "baths": 2.5,
    "sqft": 3230,
@@ -649,10 +649,10 @@
    "lat": 47.699017,
    "lon": -122.095552,
    "note": "",
-   "cdom": 74,
-   "cdomDate": "2026-12-01",
-   "cut": 35500,
-   "cutDate": "2026-11-04"
+   "cdom": 105,
+   "cdomDate": "2026-12-29",
+   "cut": 85000,
+   "cutDate": "2026-12-29"
   },
   {
    "addr": "7337 151st Ave NE",

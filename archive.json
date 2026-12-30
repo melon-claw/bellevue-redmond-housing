@@ -1,6 +1,53 @@
 {
  "entries": [
   {
+   "date": "2026-12-29",
+   "changes": [
+    "<span class=\"cl-drop\">Price drop</span> 1 cut worth $85,000: 18316 NE 111th St $1,699,500 -&gt; $1,614,500 (&minus;$85,000).",
+    "The Redmond 98052 sweep home (4BD/2.5BA, 3,230 sqft) took its second cut, after $35,500 on Nov 4, and its cumulative days were re-read at 105. It is not in a target catchment.",
+    "No new listings, no new contracts and no departures since the last refresh. Target catchments hold 8, unchanged: Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2. 17615 NE 130th Ct W and 17020 NE 129th Cir keep their addresses despite variant Redfin spellings. One 98077 home on the 98052 sweep page (19023 NE 132nd St) was dropped as out of scope.",
+    "Flag for review: 11727 165th Pl NE ($1,888,000) and 4051 171st Ave SE ($1,750,000) are still listed as Coming Soon / early access. Neither page publishes an MLS block, so both keep their stored cumulative-days readings; 11727 165th Pl NE&rsquo;s Nov 4 reading is past the 45-day staleness mark.",
+    "Reference homes: A and B stay off the active list (pending since August). Reference home C was re-read on Zillow and is still sold at $1,435,000; no change.",
+    "The 30-yr fixed is unchanged at 7.21% (Freddie Mac PMMS, Dec 24; the next survey is due Thursday). ZIP typical values (Zillow ZHVI, through Oct 31) and the $4,819 rent comp carry forward from the Dec 1 monthly refresh.",
+    "Data note: the realtor.com lookup again could not run because the browser permission for realtor.com went unanswered, so every listing keeps its realtor.com id and coordinates from the last refresh, and 4051 171st Ave SE still has no realtor.com id. With no new listings, no price histories were needed. Cumulative days was re-read for 18316 NE 111th St (price change); the two Coming Soon homes publish none, and the other 51 carry their stored readings.",
+    "This entry covers 3 days since the last refresh on 2026-12-26. Tracking 54 active listings across four school catchments + two ZIP sweeps."
+   ],
+   "read": {
+    "lean": "rent",
+    "headline": "Another quiet stretch: no arrivals, contracts or withdrawals in three days, one Redmond sweep home cut $85,000 to $1,614,500, the 30-yr fixed holds at 7.21%, and the default case still favors renting by about $221K over seven years.",
+    "points": [
+     "<strong>Inventory held at 54.</strong> Nothing arrived and nothing left since the last refresh. Target catchments still hold 8 (Audubon 2, Somerset 3, Woodridge 1, Newport Heights 2), and the two ZIP sweeps hold the rest (Redmond 98052 31, Bellevue 98008 15). 22 of 54 are under $1.5M, unchanged.",
+     "<strong>Momentum came from one price cut.</strong> 18316 NE 111th St, a Redmond 98052 sweep home outside the target catchments, came down $85,000 to $1,614,500 at 105 cumulative days, its second cut after $35,500 in early November. No other asking price moved. 35 of 54 actives carry a cut flag, the same count as last time because this home already had one.",
+     "<strong>What pending actually says.</strong> No home went under contract in these three days, but pending is a stock that drains on a 30&ndash;45 day escrow clock, not a weekly flow, and a three-day window over the holidays is too short to read as a stall. Across the 99 recorded pendings, the median home went under contract at about 35 cumulative days (quartiles roughly 15, 35 and 76), and 42 of 99 did so within a month. That median is biased low, because homes still sitting have not yet added their larger numbers: 21 actives have passed 90 days on their stored readings, against 20 pendings that reached contract after 90, and closed homes lose their count, so the true time to contract runs longer. 43 of the 99 pendings followed a logged cut. The contract logged Dec 22 is a week into escrow and the early-December ones are 24&ndash;31 days in, which is a normal closing timeline, not evidence of deals at risk.",
+     "<strong>Time on market.</strong> On the stored readings the median active listing is at 81 cumulative days and 21 of 54 are past 90; the re-read on 18316 NE 111th St moved it over the line. The page ages each reading forward to today, and on that basis 32 of 54 are past 90. The longest-sitting is still 7337 151st Ave NE at 266 days on its stored reading.",
+     "<strong>Financing is unchanged.</strong> The 30-yr fixed stays at 7.21% (Freddie Mac PMMS, Dec 24). At $1.5M with 20% down that is about $8,154 a month in principal and interest, or $10,616 with tax and insurance. The average 4BD rent comp stays at $4,819 a month (as of 2026-12).",
+     "<strong>Entry price in a strong catchment.</strong> Four target-catchment homes sit under $1.5M, unchanged: 17921 NE 27th St (Audubon) at $1,348,500, 13233 SE 51st Pl (Somerset) at $1,399,000, 12603 SE 26th Pl (Woodridge) at $1,485,000 and 2925 W Lake Sammamish Pkwy NE (Audubon) at $1,499,000. Across the whole tracker the floor is $950,000, shared by three ZIP-sweep homes outside the target catchments (16042 SE 10th St, 16382 NE 4th St and 8109 Avondale Way NE).",
+     "<strong>Implication.</strong> On the page&rsquo;s calculator at $1.5M, 20% down, 7.21%, a $4,825 rent (the slider&rsquo;s nearest step to the $4,819 comp) and 3%/yr appreciation, renting comes out about $220,870 cheaper over seven years, with breakeven around year 16. That breakeven is highly sensitive to the appreciation assumption: at 1%/yr it moves to about year 29, and at 0% renting stays cheaper for 30 years. Both ZIP typical values (Zillow ZHVI, both through Oct 31) are negative year over year, Redmond 98052 &minus;5.2% and Bellevue 98008 &minus;6.0%, so the default 3% is an assumption, not an observation."
+    ]
+   },
+   "metrics": {
+    "active": 54,
+    "strong": 8,
+    "under15": 22,
+    "rate": 7.21,
+    "zhviRedmond": 1236244,
+    "zhviBellevue": 1279261,
+    "rent": 4819,
+    "cutsTotal": 35,
+    "new": 0,
+    "pending": 0,
+    "delisted": 0,
+    "cdomMedian": 81,
+    "cdomOver90": 21,
+    "cdomMax": 266,
+    "cdomAtContractMedian": 35,
+    "pendingStock": 99,
+    "reached90Active": 21,
+    "reached90Pending": 20,
+    "pendingCutFirst": 43
+   }
+  },
+  {
    "date": "2026-12-26",
    "changes": [
     "<span class=\"cl-drop\">Price drop</span> 1 cut worth $65,001: 4038 169th Ave SE $1,315,000 -&gt; $1,249,999 (&minus;$65,001).",
